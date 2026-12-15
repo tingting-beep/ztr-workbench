@@ -1,0 +1,3325 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="green"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>个人工作台</title>
+<meta name="theme-color" content="#2f7a5b">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="个人工作台">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<style>
+/* ============ 主题变量 ============ */
+:root{
+  --bg:#f5f8f4;
+  --bg-2:#eef4ee;
+  --panel:#ffffff;
+  --panel-2:#fafcf9;
+  --ink:#1e2b24;
+  --ink-2:#566a5f;
+  --ink-3:#8fa197;
+  --line:#e3eae3;
+  --line-2:#eef2ee;
+  --brand:#2f7a5b;
+  --brand-d:#245e46;
+  --brand-soft:#e6f2ea;
+  --brand-ink:#1c4b38;
+  --accent:#b4763a;
+  --danger:#c0503f;
+  --shadow:0 1px 2px rgba(24,45,35,.05), 0 8px 24px -12px rgba(24,45,35,.16);
+  --r:14px;
+}
+html[data-theme="green"]{
+  --bg:#f5f8f4; --bg-2:#eaf3ed; --panel:#ffffff; --ink:#1e2b24; --ink-2:#566a5f;
+  --line:#e2eae3; --brand:#2f7a5b; --brand-d:#245e46; --brand-soft:#e6f2ea; --brand-ink:#1c4b38;
+}
+html[data-theme="blue"]{
+  --bg:#f4f7fa; --bg-2:#e8eff6; --panel:#ffffff; --ink:#1a2430; --ink-2:#546678;
+  --line:#e0e8f0; --brand:#1f4e79; --brand-d:#173a5b; --brand-soft:#e7eef6; --brand-ink:#13314c;
+  --accent:#a9662d;
+}
+html[data-theme="ink"]{
+  --bg:#f4f5f6; --bg-2:#ebedee; --panel:#ffffff; --ink:#1c2024; --ink-2:#5b646c;
+  --line:#e2e5e7; --brand:#37474f; --brand-d:#243036; --brand-soft:#eceff1; --brand-ink:#1b2529;
+  --accent:#8c6a3f;
+}
+html[data-theme="sand"]{
+  --bg:#faf8f2; --bg-2:#f3eee2; --panel:#fffdf8; --ink:#2b2620; --ink-2:#6b6154;
+  --line:#eae2d3; --brand:#8a6a3f; --brand-d:#6d5130; --brand-soft:#f3ece0; --brand-ink:#553f24;
+  --accent:#4f7a5b;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:14px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer;border:none;background:none}
+a{color:var(--brand)}
+
+/* ============ 顶栏 ============ */
+.topbar{
+  position:sticky; top:0; z-index:60;
+  display:flex; align-items:center; gap:14px;
+  padding:10px 16px;
+  padding-top:calc(10px + env(safe-area-inset-top));
+  background:var(--panel);
+  background:color-mix(in srgb, var(--panel) 88%, transparent);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.logo{
+  width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--brand),var(--brand-d));
+  color:#fff;font-size:15px;font-weight:600;letter-spacing:0;
+  box-shadow:0 4px 10px -4px var(--brand);
+}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt strong{font-size:14px;letter-spacing:.2px}
+.brand-txt small{color:var(--ink-3);font-size:11px}
+
+.tabs{display:flex;gap:2px;overflow-x:auto;flex:1 1 auto;min-width:0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{
+  padding:7px 12px;border-radius:9px;color:var(--ink-2);white-space:nowrap;
+  font-size:13.5px;transition:.15s;
+}
+.tabs button:hover{background:var(--bg-2);color:var(--ink)}
+.tabs button.on{background:var(--brand-soft);color:var(--brand-ink);font-weight:600}
+
+.top-actions{display:flex;gap:6px;flex-shrink:0}
+.icon-btn{
+  display:flex;align-items:center;gap:5px;
+  padding:6px 10px;border-radius:9px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink-2);font-size:12.5px;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.dot-theme{width:9px;height:9px;border-radius:50%;background:var(--brand);display:inline-block}
+
+/* ============ 布局 ============ */
+.view{padding:16px;max-width:1320px;margin:0 auto}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.panel + .panel{margin-top:14px}
+.panel-head{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  padding:11px 14px;border-bottom:1px solid var(--line-2);
+  background:linear-gradient(180deg,var(--panel-2),var(--panel));
+}
+.panel-head h3{margin:0;font-size:14.5px;font-weight:600;letter-spacing:.2px;display:flex;align-items:center;gap:8px}
+.panel-head .sub{color:var(--ink-3);font-size:11.5px;font-weight:400}
+.panel-body{padding:14px}
+.panel-body.tight{padding:0}
+.grow{flex:1}
+
+.count{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:22px;height:20px;padding:0 7px;border-radius:20px;
+  background:var(--brand-soft);color:var(--brand-ink);
+  font-size:11.5px;font-weight:600;font-variant-numeric:tabular-nums;
+}
+.count.warn{background:#fbeceb;color:#a63a2c}
+
+.btn{
+  padding:6px 11px;border-radius:8px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink-2);font-size:12.5px;white-space:nowrap;
+  transition:.14s;
+}
+.btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.primary:hover{background:var(--brand-d);border-color:var(--brand-d);color:#fff}
+.btn.ghost{border-color:transparent;background:transparent}
+.btn.ghost:hover{background:var(--bg-2)}
+.btn.danger:hover{border-color:var(--danger);color:var(--danger);background:#fbeceb}
+.btn.sm{padding:4px 8px;font-size:12px}
+.btnbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.link-btn{color:var(--brand);font-size:12.5px;padding:4px 6px;border-radius:6px}
+.link-btn:hover{background:var(--brand-soft)}
+
+/* ============ 首页 ============ */
+.home-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;align-items:stretch}
+.home-grid > .panel{display:flex;flex-direction:column}
+#p-todo .todo-list{flex:0 0 auto}
+#p-todo .todo-empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+@media(max-width:880px){.home-grid{grid-template-columns:1fr}}
+
+.todo-list{list-style:none;margin:0;padding:0}
+.todo-item{
+  display:flex;align-items:flex-start;gap:10px;padding:9px 14px;
+  border-bottom:1px dashed var(--line-2);
+}
+.todo-item:last-child{border-bottom:none}
+.todo-item .chk{
+  width:17px;height:17px;border-radius:5px;border:1.5px solid var(--line);
+  display:grid;place-items:center;flex-shrink:0;margin-top:1px;background:var(--panel);
+  font-size:11px;color:transparent;
+}
+.todo-item .chk:hover{border-color:var(--brand)}
+.todo-item.done .chk{background:var(--brand);border-color:var(--brand);color:#fff}
+.todo-item .txt{flex:1;font-size:13.5px}
+.todo-item.done .txt{color:var(--ink-3);text-decoration:line-through}
+.todo-empty{padding:26px 14px;text-align:center;color:var(--ink-3);font-size:13px}
+
+.quick-add{display:flex;gap:8px;padding:10px 14px;border-top:1px solid var(--line-2);background:var(--panel-2)}
+.input{
+  width:100%;padding:7px 10px;border-radius:8px;border:1px solid var(--line);
+  background:var(--panel);outline:none;transition:.14s;
+}
+.input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+
+/* 日历 */
+.cal-head{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line-2)}
+.cal-head .m{font-size:14px;font-weight:600}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;padding:10px 12px 14px}
+.cal-dow{text-align:center;font-size:11px;color:var(--ink-3);padding:3px 0}
+.cal-cell{
+  aspect-ratio:1/1;min-height:34px;border-radius:9px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:2px;font-size:12.5px;color:var(--ink-2);
+  font-variant-numeric:tabular-nums;position:relative;
+}
+.cal-cell.blank{visibility:hidden}
+.cal-cell:hover{background:var(--bg-2)}
+.cal-cell.today{background:var(--brand);color:#fff;font-weight:600}
+.cal-cell .dots{display:flex;gap:3px;height:5px}
+.cal-cell .dots i{width:5px;height:5px;border-radius:50%;background:var(--brand);opacity:.8}
+.cal-cell.today .dots i{background:#fff;opacity:.9}
+.cal-cell .dots i.b{background:var(--accent)}
+.cal-cell .dots i.c{background:#8a5f8f}
+.cal-cell.sel{outline:2px solid var(--brand);outline-offset:-2px}
+
+/* 环形图 */
+.chart-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+@media(max-width:880px){.chart-row{grid-template-columns:repeat(2,1fr)}}
+.chart-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:12px 10px 10px;text-align:center;box-shadow:var(--shadow);
+}
+.chart-card .tag{font-size:12.5px;color:var(--ink-2);margin-bottom:2px;font-weight:500}
+.chart-card .hint{font-size:11px;color:var(--ink-3)}
+.donut{width:100%;max-width:112px;height:auto;display:block;margin:0 auto}
+.donut .num{font-size:19px;font-weight:600;fill:var(--ink);font-variant-numeric:tabular-nums}
+.donut .lb{font-size:9px;fill:var(--ink-3)}
+
+/* ============ 表格 ============ */
+.tbl-wrap{width:100%;overflow-x:auto;border-top:1px solid var(--line-2)}
+table.dt{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%}
+table.dt th{
+  position:relative;padding:0;background:var(--panel-2);
+  border-bottom:1px solid var(--line);border-right:1px solid var(--line-2);
+  font-weight:500;font-size:12px;color:var(--ink-2);text-align:left;white-space:nowrap;
+}
+table.dt th:last-child{border-right:none}
+table.dt th .th-in{display:flex;align-items:center;gap:4px;padding:7px 8px;height:34px}
+table.dt th .th-lb{cursor:pointer;overflow:hidden;text-overflow:ellipsis;flex:1;user-select:none}
+table.dt th .th-lb:hover{color:var(--brand)}
+table.dt th .sort{font-size:9px;color:var(--brand)}
+table.dt th .fn{
+  width:18px;height:18px;border-radius:5px;display:grid;place-items:center;
+  color:var(--ink-3);font-size:10px;flex-shrink:0;
+}
+table.dt th .fn:hover{background:var(--brand-soft);color:var(--brand)}
+table.dt th .fn.on{background:var(--brand);color:#fff}
+table.dt th .rz{
+  position:absolute;right:-3px;top:0;bottom:0;width:7px;cursor:col-resize;z-index:3;
+}
+table.dt th .rz:hover{background:var(--brand-soft)}
+table.dt td{
+  padding:0;border-bottom:1px solid var(--line-2);border-right:1px solid var(--line-2);
+  vertical-align:middle;background:var(--panel);
+}
+table.dt td:last-child{border-right:none}
+table.dt tbody tr:hover td{background:var(--panel-2)}
+table.dt td input,table.dt td select{
+  width:100%;padding:7px 8px;border:none;background:transparent;outline:none;
+  font-size:12.5px;color:var(--ink);
+}
+table.dt td input:focus,table.dt td select:focus{background:var(--brand-soft);box-shadow:inset 0 0 0 1.5px var(--brand)}
+table.dt td select{cursor:pointer;appearance:none;-webkit-appearance:none}
+table.dt td.idx{text-align:center;color:var(--ink-3);font-size:12px;font-variant-numeric:tabular-nums;padding:7px 4px}
+table.dt td.act{text-align:center}
+table.dt td.act button{color:var(--ink-3);font-size:14px;padding:7px 9px;min-width:30px;min-height:30px;border-radius:6px}
+table.dt td.act button:hover{color:#fff;background:var(--danger)}
+table.dt td .pill{
+  display:inline-block;margin:6px 8px;padding:1px 8px;border-radius:20px;
+  font-size:11px;background:var(--brand-soft);color:var(--brand-ink);
+}
+table.dt td .pill.dead{background:#f5e9e7;color:#a63a2c}
+
+/* 附件单元格 */
+table.dt td.filecell{padding:4px 6px;white-space:nowrap;overflow:hidden}
+table.dt td.filecell .fname{
+  display:inline-block;max-width:calc(100% - 22px);overflow:hidden;text-overflow:ellipsis;
+  vertical-align:middle;color:var(--brand);cursor:pointer;font-size:12px;
+  text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--brand-soft);
+}
+table.dt td.filecell .fname:hover{background:var(--brand-soft)}
+table.dt td.filecell .fadd{
+  display:inline-block;color:var(--ink-3);cursor:pointer;font-size:12px;padding:2px 6px;
+  border:1px dashed var(--line);border-radius:6px;
+}
+table.dt td.filecell .fadd:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+table.dt td.filecell .fx{color:var(--ink-3);font-size:11px;padding:2px 4px;border-radius:4px;vertical-align:middle}
+table.dt td.filecell .fx:hover{color:var(--danger);background:#fbeceb}
+
+/* 长文本单元格：点击看全文 */
+table.dt td .cell-long{
+  padding:7px 8px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  cursor:pointer;min-height:32px;line-height:18px;
+}
+table.dt td .cell-long:hover{background:var(--brand-soft)}
+table.dt td .cell-long.empty{color:var(--ink-3)}
+
+.flt-pop{
+  position:fixed;z-index:200;width:216px;background:var(--panel);
+  border:1px solid var(--line);border-radius:11px;box-shadow:0 14px 40px -12px rgba(20,35,28,.35);
+  padding:9px;font-size:12.5px;
+}
+.flt-pop .fp-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;color:var(--ink-3);font-size:11.5px}
+.flt-pop .fp-list{max-height:200px;overflow:auto;margin:6px 0}
+.flt-pop label{display:flex;gap:7px;align-items:center;padding:4px 4px;border-radius:6px;cursor:pointer}
+.flt-pop label:hover{background:var(--bg-2)}
+.flt-pop label span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.flt-pop .fp-foot{display:flex;gap:6px;padding-top:6px;border-top:1px solid var(--line-2)}
+
+.tbl-foot{display:flex;align-items:center;gap:8px;padding:9px 14px;background:var(--panel-2);border-top:1px solid var(--line-2);flex-wrap:wrap}
+.tbl-foot .info{color:var(--ink-3);font-size:12px}
+
+/* ============ 灵感 / 速记槽 ============ */
+.slot-list{display:flex;flex-direction:column;gap:7px}
+.slot{display:flex;gap:6px;align-items:center}
+.slot .no{
+  width:20px;height:20px;border-radius:6px;background:var(--bg-2);color:var(--ink-3);
+  display:grid;place-items:center;font-size:11px;flex-shrink:0;font-variant-numeric:tabular-nums;
+}
+.slot .txt{flex:1;min-width:0}
+.slot .txt input{
+  width:100%;padding:7px 10px;border-radius:8px;border:1px solid var(--line);
+  background:var(--panel-2);outline:none;font-size:13px;
+}
+.slot .txt input:focus{border-color:var(--brand);background:var(--panel);box-shadow:0 0 0 3px var(--brand-soft)}
+.slot.done .txt input{text-decoration:line-through;color:var(--ink-3);background:transparent;border-color:transparent}
+.slot .mini{
+  padding:5px 8px;border-radius:7px;border:1px solid var(--line);background:var(--panel);
+  font-size:11.5px;color:var(--ink-2);white-space:nowrap;
+}
+.slot .mini:hover{border-color:var(--brand);color:var(--brand)}
+.slot .mini.ok:hover{border-color:var(--brand);background:var(--brand-soft)}
+.slot .mini.no:hover{border-color:var(--danger);color:var(--danger);background:#fbeceb}
+.slot-hint{font-size:11.5px;color:var(--ink-3);margin:0 0 9px}
+
+/* 双栏：灵感 / 成文 */
+.duo{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:14px;align-items:stretch;margin-bottom:14px}
+.duo > .panel{display:flex;flex-direction:column}
+@media(max-width:980px){.duo{grid-template-columns:1fr}}
+
+/* ============ 其他页 ============ */
+.kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.kv .cell{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--panel-2)}
+.kv .cell b{display:block;font-size:18px;font-variant-numeric:tabular-nums;letter-spacing:.4px}
+.kv .cell span{color:var(--ink-3);font-size:11.5px}
+.note-list{display:flex;flex-direction:column;gap:8px}
+.note{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--panel-2)}
+.note textarea{flex:1;border:none;background:transparent;outline:none;resize:vertical;min-height:34px;font-size:13px;line-height:1.6}
+.note .del{color:var(--ink-3);padding:2px 6px;border-radius:5px}
+.note .del:hover{color:var(--danger);background:#fbeceb}
+.toast-tip{border-left:3px solid var(--brand);background:var(--brand-soft);color:var(--brand-ink);padding:10px 12px;border-radius:8px;font-size:12.5px;line-height:1.7}
+
+/* 统计条 */
+.stat-strip{display:flex;gap:18px;flex-wrap:wrap;padding:10px 14px;background:var(--panel-2);border-bottom:1px solid var(--line-2)}
+.stat-strip div{font-size:12.5px;color:var(--ink-2)}
+.stat-strip b{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums;margin-right:3px}
+
+/* ============ toast / sheet ============ */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1e2b24;color:#fff;padding:9px 16px;border-radius:20px;font-size:12.5px;
+  opacity:0;pointer-events:none;transition:.22s;z-index:300;max-width:80vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.sheet-mask{position:fixed;inset:0;background:rgba(20,30,25,.34);z-index:250;display:flex;align-items:flex-end;justify-content:center}
+.sheet-mask[hidden]{display:none}
+.sheet{background:var(--panel);width:min(560px,100%);border-radius:16px 16px 0 0;max-height:76vh;display:flex;flex-direction:column}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;padding:13px 16px;border-bottom:1px solid var(--line)}
+.sheet-body{padding:16px;overflow:auto;font-size:13px;color:var(--ink-2)}
+.sheet-body p{margin:0 0 10px;line-height:1.75}
+.sheet-body .btn{margin:0 6px 6px 0}
+
+/* 主题选择 */
+.theme-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(max-width:560px){.theme-grid{grid-template-columns:repeat(2,1fr)}}
+.theme-card{
+  border:1.5px solid var(--line);border-radius:11px;padding:9px;background:var(--panel);
+  text-align:left;position:relative;transition:.15s;
+}
+.theme-card:hover{border-color:var(--brand)}
+.theme-card.on{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.theme-card .sw{display:flex;gap:4px;margin-bottom:6px}
+.theme-card .sw i{width:14px;height:14px;border-radius:4px}
+.theme-card b{font-size:12.5px;font-weight:600;display:block}
+.theme-card span{font-size:11px;color:var(--ink-3)}
+
+/* 手机底部安全区 + 触屏编辑 */
+@media(max-width:640px){
+  .view{padding:12px}
+  .panel-body{padding:12px}
+  .brand-txt small{display:none}
+  .top-actions .icon-btn span:not(.dot-theme){display:none}
+  .donut{max-width:88px}
+  /* iOS Safari 遇到字号小于 16px 的输入框会自动放大页面，统一抬到 16 */
+  input,select,textarea{font-size:16px!important}
+  table.dt td input,table.dt td select{font-size:16px!important;padding-left:6px;padding-right:6px}
+  .btn,.mini,.icon-btn,.slot .mini,#sheetTitle+button{min-height:34px}
+  .slot .txt input{padding:9px 10px}
+  .quick-add .input{padding:9px 10px}
+  .tab, .tabs button{padding:9px 12px}
+  .sheet{max-height:82vh}
+}
+
+</style>
+<style>.topbar .brand-txt strong::after{content:" · 离线版";font-size:10px;color:var(--ink-3);font-weight:400}</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">台</span>
+    <div class="brand-txt">
+      <strong>个人工作台</strong>
+      <small id="todayLabel">2026 年 12 月 15 日 · 周二</small>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs"><button data-tab="home" class="">首页</button><button data-tab="gzh">公众号选题</button><button data-tab="sph">视频号选题</button><button data-tab="tools">工具类</button><button data-tab="exercise">锻炼</button><button data-tab="tcm">中医</button><button data-tab="checklist">每日清单</button><button data-tab="other" class="on">其他</button></nav>
+  <div class="top-actions">
+    <button class="icon-btn" id="btnTheme" title="切换风格"><span class="dot-theme"></span>风格</button>
+    <button class="icon-btn" id="btnMenu" title="数据"><span>⋯</span></button>
+  </div>
+</header>
+
+<main id="view" class="view"><div class="duo"><section class="panel"><div class="panel-head"><h3>随手记</h3><span class="sub">还没归类的想法都堆这儿</span><span class="grow"></span><button class="btn sm" data-act="note-add">+ 新建</button></div><div class="panel-body"><div class="todo-empty">暂时空着。这里留着放「其他」模块，后续要加就加。</div></div></section><section class="panel"><div class="panel-head"><h3>数据总览</h3></div><div class="panel-body"><div class="kv"><div class="cell"><b>0</b><span>公众号选题</span></div><div class="cell"><b>0</b><span>公众号成文</span></div><div class="cell"><b>0</b><span>视频号选题</span></div><div class="cell"><b>0</b><span>视频号成文</span></div><div class="cell"><b>0</b><span>工具库</span></div><div class="cell"><b>0</b><span>锻炼记录</span></div><div class="cell"><b>0</b><span>中医学习</span></div><div class="cell"><b>0</b><span>记录总数</span></div><div class="cell"><b>0</b><span>工具库附件</span></div><div class="cell"><b>0KB</b><span>已占用（上限约 5MB）</span></div></div></div></section></div><section class="panel"><div class="panel-head"><h3>备份与迁移</h3><span class="sub">换电脑、换手机、清缓存前，先导出一份</span></div><div class="panel-body"><div class="btnbar" style="margin-bottom:12px"><button class="btn primary" data-act="exp">导出完整备份（.json）</button><button class="btn" data-act="imp">导入备份</button><button class="btn" data-act="copylink">复制工作台链接</button><button class="btn danger" data-act="reset">清空全部数据</button></div><div class="toast-tip">数据存在你这台设备的浏览器里（localStorage），断网也能用、刷新不丢。换设备时：先在旧设备「导出完整备份」，在新设备打开同一个链接后「导入备份」。工具库的附件也一起打包在 json 里，所以备份文件会比较大。</div><div class="toast-tip" style="margin-top:10px">浏览器本地空间大约 5MB，附件本身占地方。上面的「已占用」快到 4MB 时，导出一份备份、把用不上的附件删掉，不然会存不进去。</div></div></section><section class="panel"><div class="panel-head"><h3>云端同步</h3><span class="sub">手机 / 电脑 / 任意浏览器看同一份数据</span></div><div class="panel-body" id="syncPanel"><div class="btnbar" style="margin-bottom:10px"><span class="pill dead">同步未开启</span><span style="color:var(--ink-3);font-size:12px">上次同步：从未</span></div><div style="display:grid;gap:8px;margin-bottom:10px"><label style="font-size:12px;color:var(--ink-2)">GitHub 个人访问令牌（只需 gist 权限，只存在本机）<input class="input" id="syncToken" type="password" autocomplete="off" value="" placeholder="ghp_..."></label><label style="font-size:12px;color:var(--ink-2)">同步码（已有就填，留空自动新建）<input class="input" id="syncGist" value="" placeholder="留空 = 新建一份云端数据"></label><label style="font-size:12px;color:var(--ink-2)">发布令牌（需要 repo 权限，用来生成公网网址；留空则用上面的令牌）<input class="input" id="pubToken" type="password" autocomplete="off" value="" placeholder="勾了 repo 的 ghp_..."></label></div><div class="btnbar"><button class="btn primary" data-sync="enable">新建云端数据并开启</button><button class="btn" data-sync="push">立即上传</button><button class="btn" data-sync="pull">立即下载</button><button class="btn" data-sync="copy">复制同步码</button><button class="btn primary" data-sync="publish">生成公网网址</button></div><div class="toast-tip" style="margin-top:12px">怎么开：GitHub → Settings → Developer settings → Personal access tokens → Generate new token (classic)，只勾 <b>gist</b>，复制那串 ghp_ 开头的令牌填上面，点开启。手机上和别的电脑用同一个令牌 + 同一个同步码，就能看到同一份数据。</div><div class="toast-tip" style="margin-top:8px">改动后约 2.5 秒自动上传，每 45 秒自动检查一次云端。数据放在你自己的私有 Gist 里，令牌和同步码别发给别人。附件也一起同步，太大的附件（整体超 950KB）会同步失败。</div><div class="toast-tip" style="margin-top:8px">换了带 repo 权限的发布令牌，点「生成公网网址」，它会自动建一个公开仓库、把工作台文件传上去、开启 GitHub Pages。约 1 分钟后拿到一个 <b>https://你的用户名.github.io/ztr-workbench/</b> 的网址，那个才是真正公网、可以在手机加图标的网址。</div></div></section></main>
+
+<div class="sheet-mask" id="sheetMask" hidden="">
+  <div class="sheet" id="sheet">
+    <div class="sheet-head">
+      <strong id="sheetTitle">数据与备份</strong>
+      <button class="link-btn" id="sheetClose">关闭</button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast">正在创建仓库…</div>
+
+<script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+<script>
+/* store.js */
+/* ================= 数据层 ================= */
+(function (global) {
+  'use strict';
+
+  var KEY = 'ztr_workbench_v2';
+  var BAK = 'ztr_workbench_v2_bak';
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function ymd(d) {
+    var x = d || new Date();
+    return x.getFullYear() + '-' + pad(x.getMonth() + 1) + '-' + pad(x.getDate());
+  }
+  function uid() { return 'r' + Math.random().toString(36).slice(2, 7) + Date.now().toString(36).slice(-4); }
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+
+  function blank() {
+    return {
+      version: 2,
+      theme: 'green',
+      lastOpen: ymd(),
+      gzh: { pool: [], insp: [], arts: [], artsDraft: [] },
+      sph: { pool: [], insp: [], arts: [], artsDraft: [] },
+      tools: { insp: [], lib: [] },
+      exercise: { today: [], lib: [] },
+      tcm: { today: [], lib: [] },
+      checklist: { today: [], lib: [] },
+      other: { notes: [] }
+    };
+  }
+
+  var listeners = [];
+  var saveTimer = null;
+  var Store = {
+    state: blank(),
+    TODAY: ymd,
+
+    /* ---- 读写 ---- */
+    load: function () {
+      if (Store._loaded && Store._dirty) Store.save(true);
+      Store._loaded = true;
+      var raw = null;
+      try { raw = localStorage.getItem(KEY); } catch (e) { }
+      if (!raw) {
+        // 没有正式数据时，尝试恢复上次备份
+        try {
+          var b = localStorage.getItem(BAK);
+          if (b) raw = b;
+        } catch (e) { }
+      }
+      var s = null;
+      if (raw) {
+        try { s = JSON.parse(raw); } catch (e) { s = null; }
+      }
+      if (!s || typeof s !== 'object') s = blank();
+      Store.state = Store.migrate(s);
+      Store.rollover(true);
+      return Store.state;
+    },
+
+    migrate: function (s) {
+      var d = blank();
+      Object.keys(d).forEach(function (k) {
+        if (s[k] === undefined || s[k] === null) return;
+        if (typeof d[k] === 'string' || typeof d[k] === 'number') s[k] = s[k];
+        else if (Array.isArray(d[k])) { if (!Array.isArray(s[k])) s[k] = d[k]; }
+        else if (typeof d[k] === 'object') {
+          if (typeof s[k] !== 'object' || s[k] === null) s[k] = d[k];
+          else {
+            Object.keys(d[k]).forEach(function (kk) {
+              if (!Array.isArray(s[k][kk])) s[k][kk] = d[k][kk];
+            });
+          }
+        }
+      });
+      return s;
+    },
+
+    save: function (immediate) {
+      if (saveTimer) clearTimeout(saveTimer);
+      var doIt = function () {
+        try {
+          var raw = JSON.stringify(Store.state);
+          localStorage.setItem(KEY, raw);
+          localStorage.setItem(BAK, raw);
+          Store._dirty = false;
+        } catch (e) {
+          global.toast && global.toast('本地保存失败，请先导出备份');
+        }
+        saveTimer = null;
+      };
+      if (immediate) doIt();
+      else saveTimer = setTimeout(doIt, 250);
+      Store._dirty = true;
+    },
+
+    mutate: function (fn) {
+      fn(Store.state);
+      Store.save();
+      Store.emit();
+    },
+
+    on: function (fn) { listeners.push(fn); },
+    emit: function () { listeners.forEach(function (f) { try { f(); } catch (e) { console.warn(e); } }); },
+
+    setTheme: function (t) {
+      Store.state.theme = t;
+      document.documentElement.setAttribute('data-theme', t);
+      Store.save(true);
+      Store.emit();
+    },
+
+    /* ---- 跨日自动归档 ---- */
+    rollover: function (silent) {
+      var s = Store.state, t = ymd();
+      var moved = 0;
+      if (s.lastOpen !== t) {
+        // 锻炼：今日 -> 锻炼库
+        s.exercise.today.forEach(function (it) { if (it.name) { s.exercise.lib.push(clone(it)); moved++; } });
+        s.exercise.today = [];
+        // 中医：今日 -> 学习库
+        s.tcm.today.forEach(function (it) { if (it.name) { s.tcm.lib.push(clone(it)); moved++; } });
+        s.tcm.today = [];
+        // 每日清单：今日 -> 本月计划库
+        s.checklist.today.forEach(function (it) {
+          if (it.text) { s.checklist.lib.push({ id: it.id, date: it.date || s.lastOpen, text: it.text, done: !!it.done }); moved++; }
+        });
+        s.checklist.today = [];
+        s.lastOpen = t;
+        if (!silent) Store.save(true);
+      }
+      return moved;
+    },
+
+    /* ---- 今日灵感槽（4 条） ---- */
+    inspOf: function (mod) {
+      var t = ymd();
+      var list = Store.state[mod].insp.filter(function (r) { return r.date === t; });
+      var out = [];
+      for (var i = 0; i < 4; i++) {
+        var r = list.filter(function (x) { return x.slot === i; })[0];
+        out.push(r || { id: null, date: t, slot: i, text: '', state: 'live' });
+      }
+      // 超出 4 条的（用户手动加的）
+      list.forEach(function (r) { if (r.slot >= 4) out.push(r); });
+      return out;
+    },
+
+    setInsp: function (mod, slot, text) {
+      var t = ymd();
+      var arr = Store.state[mod].insp;
+      var r = arr.filter(function (x) { return x.date === t && x.slot === slot; })[0];
+      if (!r) {
+        r = { id: uid(), date: t, slot: slot, text: '', state: 'live' };
+        arr.push(r);
+      }
+      r.text = text;
+      if (r.state === 'dead' || r.state === 'moved') {
+        // 重新编辑 -> 恢复
+        if (text.trim()) r.state = 'live';
+      }
+      Store.save();
+    },
+
+    addInspSlot: function (mod) {
+      var t = ymd();
+      var list = Store.state[mod].insp.filter(function (r) { return r.date === t; });
+      var slot = list.length ? Math.max.apply(null, list.map(function (r) { return r.slot; })) + 1 : 0;
+      Store.state[mod].insp.push({ id: uid(), date: t, slot: slot, text: '', state: 'live' });
+      Store.save(); Store.emit();
+    },
+
+    /* ---- 通用记录 ---- */
+    addRow: function (arr, obj) {
+      var rec = Object.assign({ id: uid(), _d: ymd() }, obj || {});
+      arr.push(rec);
+      Store.save();
+      return rec;
+    },
+
+    /* ---- 周统计：本周（周一起）有记录的日期集合 ---- */
+    weekDates: function () {
+      var now = new Date();
+      var dow = (now.getDay() + 6) % 7;
+      var mon = new Date(now.getFullYear(), now.getMonth(), now.getDate() - dow);
+      var out = [];
+      for (var i = 0; i < 7; i++) {
+        var d = new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + i);
+        out.push(ymd(d));
+      }
+      return out;
+    },
+
+    weekStat: function () {
+      var s = Store.state, wk = Store.weekDates();
+      var inWk = function (d) { return wk.indexOf(d) > -1; };
+      function daysOf(list, dateFn) {
+        var set = {};
+        list.forEach(function (r) {
+          var d = dateFn(r);
+          if (d && inWk(d)) set[d] = 1;
+        });
+        return Object.keys(set).length;
+      }
+      return {
+        week: wk,
+        gzh: daysOf(s.gzh.arts, function (r) { return r.date || r._d; }),
+        sph: daysOf(s.sph.arts, function (r) { return r.date || r._d; }),
+        tools: daysOf(s.tools.lib, function (r) { return r._d; }),
+        exercise: daysOf(s.exercise.lib, function (r) { return r.date; }),
+        tcm: daysOf(s.tcm.lib, function (r) { return r.date; })
+      };
+    },
+
+    dayStat: function (d) {
+      var s = Store.state;
+      var n = 0;
+      s.gzh.arts.forEach(function (r) { if ((r.date || r._d) === d) n++; });
+      s.sph.arts.forEach(function (r) { if ((r.date || r._d) === d) n++; });
+      s.tools.lib.forEach(function (r) { if (r._d === d) n++; });
+      s.exercise.lib.forEach(function (r) { if (r.date === d) n++; });
+      s.tcm.lib.forEach(function (r) { if (r.date === d) n++; });
+      var cl = s.checklist.today.filter(function (r) { return r.text; }).length
+        + s.checklist.lib.filter(function (r) { return r.date === d; }).length;
+      return { total: n, checklist: cl };
+    },
+
+    /* ---- 备份 / 恢复 ---- */
+    usageKB: function () {
+      try { return Math.round((localStorage.getItem(KEY) || '').length * 2 / 1024); }
+      catch (e) { return 0; }
+    },
+    exportAll: function () { return clone(Store.state); },
+    importAll: function (obj) {
+      if (!obj || typeof obj !== 'object') throw new Error('文件格式不对');
+      Store.state = Store.migrate(obj);
+      Store.save(true);
+      Store.emit();
+    },
+    reset: function () {
+      Store.state = blank();
+      Store.save(true);
+      Store.emit();
+    }
+  };
+
+  global.Store = Store;
+  global.uid = uid;
+  global.ymd = ymd;
+})(window);
+
+</script>
+<script>
+/* ui.js */
+/* ================= 页面公共小件 ================= */
+(function (g) {
+  'use strict';
+  var ui = {};
+
+  ui.esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m];
+    });
+  };
+
+  ui.count = function (n, warn) {
+    return '<span class="count' + (warn ? ' warn' : '') + '">' + n + '</span>';
+  };
+
+  ui.panel = function (o) {
+    return '<section class="panel"' + (o.id ? ' id="' + o.id + '"' : '') + '>'
+      + '<div class="panel-head">'
+      + '<h3>' + o.title + (o.count === undefined ? '' : ui.count(o.count)) + '</h3>'
+      + (o.sub ? '<span class="sub">' + o.sub + '</span>' : '')
+      + '<span class="grow"></span>'
+      + (o.tools ? '<div class="btnbar">' + o.tools + '</div>' : '')
+      + '</div>'
+      + (o.strip || '')
+      + (o.body || '')
+      + '</section>';
+  };
+
+  /* 环形图：done/total 天 */
+  ui.donut = function (done, total, color, unit) {
+    var r = 34, c = 2 * Math.PI * r, pct = total ? Math.min(1, done / total) : 0;
+    var len = c * pct;
+    return '<svg class="donut" viewBox="0 0 100 100">'
+      + '<circle cx="50" cy="50" r="' + r + '" fill="none" stroke="var(--line)" stroke-width="11"/>'
+      + (pct > 0 ? '<circle cx="50" cy="50" r="' + r + '" fill="none" stroke="' + color + '" stroke-width="11" stroke-linecap="round" stroke-dasharray="' + len + ' ' + c + '" transform="rotate(-90 50 50)"/>' : '')
+      + '<text class="num" x="50" y="50" text-anchor="middle" dominant-baseline="central">' + done + '/' + total + '</text>'
+      + '<text class="lb" x="50" y="70" text-anchor="middle">' + (unit || '天') + '</text>'
+      + '</svg>';
+  };
+
+  /* ---- 4 条速记槽（按日期持久化） ---- */
+  ui.getSlots = function (arr, date, min) {
+    var n = min || 4;
+    var list = arr.filter(function (r) { return r.date === date; });
+    var out = [];
+    for (var i = 0; i < n; i++) {
+      var hit = list.filter(function (r) { return r.slot === i; })[0];
+      out.push(hit || { id: null, date: date, slot: i, text: '', state: 'live' });
+    }
+    list.forEach(function (r) { if (r.slot >= n) out.push(r); });
+    return out;
+  };
+
+  ui.ensureSlot = function (arr, date, slot) {
+    var r = arr.filter(function (x) { return x.date === date && x.slot === slot; })[0];
+    if (!r) {
+      r = { id: g.uid(), date: date, slot: slot, text: '', state: 'live' };
+      arr.push(r);
+    }
+    return r;
+  };
+
+  ui.slotRow = function (i, rec, actions, attr) {
+    attr = attr || 'slot-in';
+    var cls = 'slot' + (rec.state === 'dead' || rec.state === 'moved' ? ' done' : '');
+    var dis = rec.state === 'dead' || rec.state === 'moved';
+    return '<div class="' + cls + '" data-slot="' + i + '">'
+      + '<span class="no">' + (i + 1) + '</span>'
+      + '<span class="txt"><input data-' + attr + '="' + i + '" value="' + ui.esc(rec.text) + '" '
+      + 'placeholder="第 ' + (i + 1) + ' 条…" ' + (dis ? 'readonly' : '') + '></span>'
+      + (actions || '')
+      + '</div>';
+  };
+
+  /* 顶部统计条 */
+  ui.stats = function (items) {
+    return '<div class="stat-strip">' + items.map(function (it) {
+      return '<div><b>' + it.v + '</b>' + it.k + '</div>';
+    }).join('') + '</div>';
+  };
+
+  /* 选区/下载/上传按钮组 */
+  ui.btn = function (act, label, cls) {
+    return '<button class="btn sm ' + (cls || '') + '" data-act="' + act + '">' + label + '</button>';
+  };
+
+  /* 工作台自己的确认弹窗：不依赖浏览器原生 confirm（预览容器里会被吞掉） */
+  ui.confirm = function (o) {
+    var mask = document.getElementById('sheetMask');
+    var titleEl = document.getElementById('sheetTitle');
+    var body = document.getElementById('sheetBody');
+    if (!mask || !body) {
+      if (o && o.onYes && (!window.confirm || window.confirm(o.message || '确定吗？'))) o.onYes();
+      return;
+    }
+    if (titleEl) titleEl.textContent = o.title || '请确认';
+    body.innerHTML = '<div style="font-size:13.5px;line-height:1.8;color:var(--ink);padding:2px 0 6px">'
+      + ui.esc(o.message || '确定要这么做吗？') + '</div>'
+      + (o.tip ? '<div class="toast-tip" style="margin:4px 0 12px">' + ui.esc(o.tip) + '</div>' : '')
+      + '<div class="btnbar" style="justify-content:flex-end;margin-top:12px">'
+      + '<button class="btn" id="cfNo">取消</button>'
+      + '<button class="btn ' + (o.danger ? 'danger' : 'primary') + '" id="cfYes">' + ui.esc(o.yesText || '确定') + '</button>'
+      + '</div>';
+    mask.hidden = false;
+
+    document.getElementById('cfNo').onclick = function () {
+      mask.hidden = true;
+      if (o.onNo) o.onNo();
+    };
+    document.getElementById('cfYes').onclick = function () {
+      mask.hidden = true;
+      if (o.onYes) o.onYes();
+    };
+  };
+
+  /* 文本编辑弹层：点开长单元格看全文 / 修改 */
+  ui.openTextEditor = function (o) {
+    var mask = document.getElementById('sheetMask');
+    var titleEl = document.getElementById('sheetTitle');
+    var body = document.getElementById('sheetBody');
+    if (!mask || !body) return;
+    if (titleEl) titleEl.textContent = o.title || '编辑';
+
+    body.innerHTML = '<textarea id="edTa" class="input" style="min-height:260px;resize:vertical;line-height:1.8;font-size:13.5px" '
+      + 'placeholder="' + ui.esc(o.placeholder || '') + '"></textarea>'
+      + '<div class="btnbar" style="margin-top:12px;align-items:center">'
+      + '<span id="edCnt" style="color:var(--ink-3);font-size:12px"></span>'
+      + '<span class="grow"></span>'
+      + '<button class="btn" id="edCancel">取消</button>'
+      + '<button class="btn primary" id="edSave">保存</button></div>';
+    mask.hidden = false;
+
+    var ta = document.getElementById('edTa');
+    var cnt = document.getElementById('edCnt');
+    ta.value = String(o.value == null ? '' : o.value);
+    var upd = function () { cnt.textContent = ta.value.length + ' 字'; };
+    upd();
+    ta.addEventListener('input', upd);
+    setTimeout(function () { ta.focus(); }, 30);
+
+    document.getElementById('edCancel').onclick = function () { mask.hidden = true; };
+    document.getElementById('edSave').onclick = function () {
+      var txt = ta.value;
+      mask.hidden = true;
+      if (o.onSave) o.onSave(txt);
+    };
+  };
+
+  g.ui = ui;
+})(window);
+
+</script>
+<script>
+/* table.js */
+/* ================= 通用组件：toast / Excel / 可编辑表格 ================= */
+(function (global) {
+  'use strict';
+
+  /* ---------- toast ---------- */
+  var toastEl, toastTimer;
+  function toast(msg) {
+    if (!toastEl) toastEl = document.getElementById('toast');
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- Excel ---------- */
+  var Excel = {
+    has: function () { return typeof XLSX !== 'undefined'; },
+
+    readFile: function (file) {
+      return new Promise(function (resolve, reject) {
+        var name = (file.name || '').toLowerCase();
+        var isCSV = /\.csv$/.test(name);
+        if (!isCSV && !Excel.has()) {
+          reject(new Error('Excel 组件还没加载（可能断网了），可先另存为 .csv 再上传'));
+          return;
+        }
+        var reader = new FileReader();
+        reader.onerror = function () { reject(new Error('读取文件失败')); };
+        if (isCSV) {
+          reader.onload = function () {
+            try { resolve(Excel.parseCSV(String(reader.result || ''))); }
+            catch (e) { reject(e); }
+          };
+          reader.readAsText(file, 'utf-8');
+        } else {
+          reader.onload = function () {
+            try {
+              var wb = XLSX.read(new Uint8Array(reader.result), { type: 'array', cellDates: true });
+              var ws = wb.Sheets[wb.SheetNames[0]];
+              var aoa = XLSX.utils.sheet_to_json(ws, { header: 1, raw: false, defval: '' });
+              resolve(Excel.aoaToRows(aoa));
+            } catch (e) { reject(e); }
+          };
+          reader.readAsArrayBuffer(file);
+        }
+      });
+    },
+
+    parseCSV: function (text) {
+      text = text.replace(/^\uFEFF/, '');
+      var rows = [], row = [], cell = '', q = false;
+      for (var i = 0; i < text.length; i++) {
+        var c = text[i];
+        if (q) {
+          if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; }
+          else cell += c;
+        } else {
+          if (c === '"') q = true;
+          else if (c === ',') { row.push(cell); cell = ''; }
+          else if (c === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; }
+          else if (c === '\r') { }
+          else cell += c;
+        }
+      }
+      if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+      return Excel.aoaToRows(rows);
+    },
+
+    aoaToRows: function (aoa) {
+      if (!aoa || !aoa.length) return [];
+      var head = aoa[0].map(function (h) { return String(h == null ? '' : h).trim(); });
+      var out = [];
+      for (var i = 1; i < aoa.length; i++) {
+        var r = aoa[i];
+        if (!r || !r.length) continue;
+        var empty = r.every(function (v) { return String(v == null ? '' : v).trim() === ''; });
+        if (empty) continue;
+        var obj = {};
+        head.forEach(function (h, j) { if (h) obj[h] = String(r[j] == null ? '' : r[j]).trim(); });
+        out.push(obj);
+      }
+      return { headers: head, rows: out };
+    },
+
+    download: function (objRows, columns, filename) {
+      var cols = columns.filter(function (c) { return c.type !== 'act'; });
+      var head = cols.map(function (c) { return c.label; });
+      var body = objRows.map(function (r, i) {
+        return cols.map(function (c) {
+          if (c.type === 'index') return i + 1;
+          if (c.type === 'file') return r[c.key] && r[c.key].name ? r[c.key].name : '';
+          return r[c.key] == null ? '' : r[c.key];
+        });
+      });
+      if (Excel.has()) {
+        var aoa = [head].concat(body);
+        var ws = XLSX.utils.aoa_to_sheet(aoa);
+        ws['!cols'] = head.map(function (h) { return { wch: Math.max(10, String(h).length * 2 + 4) }; });
+        var wb = XLSX.utils.book_new();
+        XLSX.utils.book_append_sheet(wb, ws, 'Sheet1');
+        XLSX.writeFile(wb, filename + '.xlsx');
+        toast('已导出 ' + filename + '.xlsx');
+      } else {
+        var lines = [head].concat(body).map(function (row) {
+          return row.map(function (v) {
+            var s = String(v == null ? '' : v);
+            return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+          }).join(',');
+        });
+        var blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = filename + '.csv';
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 3000);
+        toast('已导出 ' + filename + '.csv');
+      }
+    },
+
+    pick: function (cb) {
+      var inp = document.createElement('input');
+      inp.type = 'file';
+      inp.accept = '.xlsx,.xls,.csv';
+      inp.onchange = function () {
+        var f = inp.files && inp.files[0];
+        if (!f) return;
+        Excel.readFile(f).then(function (res) { cb(res, f.name); })
+          .catch(function (e) { toast('解析失败：' + e.message); });
+      };
+      inp.click();
+    },
+
+    /* 把 Excel 行按「表头名 -> 列 key」映射后写入目标数组 */
+    mapRows: function (res, columns, afterMap) {
+      var byLabel = {};
+      columns.forEach(function (c) {
+        if (c.type !== 'index' && c.type !== 'act' && c.type !== 'file') byLabel[c.label] = c;
+      });
+      var mapped = [], unmatched = [];
+      res.rows.forEach(function (r) {
+        var obj = {};
+        Object.keys(r).forEach(function (h) {
+          var col = byLabel[h];
+          if (col) {
+            var v = r[h];
+            if (col.type === 'select' && col.options && v && col.options.indexOf(v) === -1) {
+              // 容错：模糊匹配
+              var hit = col.options.filter(function (o) { return v.indexOf(o) > -1 || o.indexOf(v) > -1; })[0];
+              if (hit) v = hit;
+            }
+            obj[col.key] = v;
+          }
+        });
+        if (!Object.keys(obj).length) { unmatched.push(r); return; }
+        mapped.push(obj);
+      });
+      (afterMap || function (m) { return m; })(mapped);
+      return { added: mapped.length, skipped: unmatched.length };
+    }
+  };
+
+  /* ---------- 附件（存在记录里，本机可长期打开） ---------- */
+  var FILE_MAX = 1.5 * 1024 * 1024; // 单个附件 1.5MB 上限（浏览器本地存储总量约 5MB）
+  var MIME_BY_EXT = {
+    doc: 'application/msword',
+    docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+    xls: 'application/vnd.ms-excel',
+    xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+    pdf: 'application/pdf',
+    html: 'text/html', htm: 'text/html',
+    txt: 'text/plain', md: 'text/markdown', csv: 'text/csv',
+    png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp'
+  };
+
+  function sizeText(n) {
+    if (!n) return '';
+    if (n < 1024) return n + 'B';
+    if (n < 1024 * 1024) return (n / 1024).toFixed(0) + 'KB';
+    return (n / 1024 / 1024).toFixed(1) + 'MB';
+  }
+
+  function pickAttachment(cb) {
+    var inp = document.createElement('input');
+    inp.type = 'file';
+    inp.accept = '.doc,.docx,.xls,.xlsx,.pdf,.html,.htm,.txt,.md,.csv,.png,.jpg,.jpeg,.webp';
+    inp.onchange = function () {
+      var f = inp.files && inp.files[0];
+      if (!f) return;
+      if (f.size > FILE_MAX) {
+        toast('文件超过 1.5MB（' + sizeText(f.size) + '），浏览器本地存不下，请压缩或转 PDF 后再传');
+        return;
+      }
+      var fr = new FileReader();
+      fr.onerror = function () { toast('读取文件失败'); };
+      fr.onload = function () {
+        var s = String(fr.result || '');
+        var comma = s.indexOf(',');
+        var ext = (f.name.split('.').pop() || '').toLowerCase();
+        cb({
+          name: f.name,
+          type: f.type || MIME_BY_EXT[ext] || 'application/octet-stream',
+          size: f.size,
+          ext: ext,
+          data: comma > -1 ? s.slice(comma + 1) : s
+        });
+      };
+      fr.readAsDataURL(f);
+    };
+    inp.click();
+  }
+
+  function openAttachment(f) {
+    if (!f || !f.data) { toast('这条没有附件'); return; }
+    try {
+      var bin = atob(f.data);
+      var arr = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      var blob = new Blob([arr], { type: f.type || 'application/octet-stream' });
+      var url = URL.createObjectURL(blob);
+      var w = window.open(url, '_blank');
+      if (!w) {
+        var a = document.createElement('a');
+        a.href = url; a.download = f.name; a.click();
+      }
+      if (/^(doc|docx|xls|xlsx)$/i.test(f.ext || '')) {
+        toast('Word / Excel 浏览器不能直接预览，会下载到本地打开');
+      }
+      setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+    } catch (e) {
+      toast('打开失败：' + e.message);
+    }
+  }
+
+  /* ---------- 可编辑数据表格 ---------- */
+  function DataTable(host, opts) {
+    var cols = opts.columns;
+    var rows = opts.rows || [];
+    var onChange = opts.onChange || function () { };
+    var filterKey = opts.saveKey || '';
+    var filters = {};
+    var sort = { key: null, dir: 1 };
+    var widths = cols.map(function (c) { return c.width || 140; });
+    var pop = null;
+
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m];
+      });
+    }
+
+    function val(r, c) {
+      if (c.type === 'index') return '';
+      return r[c.key] == null ? '' : r[c.key];
+    }
+
+    function passesFilters(r) {
+      return Object.keys(filters).every(function (k) {
+        var set = filters[k];
+        if (!set || !set.size) return true;
+        var v = String(r[k] == null ? '' : r[k]);
+        return set.has(v) || set.has('（空白）') && v === '';
+      });
+    }
+
+    function view() {
+      var list = rows.filter(passesFilters);
+      if (sort.key) {
+        list = list.slice().sort(function (a, b) {
+          var av = a[sort.key], bv = b[sort.key];
+          var an = parseFloat(av), bn = parseFloat(bv);
+          var num = !isNaN(an) && !isNaN(bn) && String(av).trim() !== '' && String(bv).trim() !== '';
+          if (num) return (an - bn) * sort.dir;
+          return String(av == null ? '' : av).localeCompare(String(bv == null ? '' : bv), 'zh') * sort.dir;
+        });
+      }
+      return list;
+    }
+
+    function render() {
+      var list = view();
+      var total = 0; cols.forEach(function (c) { total += widths[cols.indexOf(c)]; });
+      var html = '<div class="tbl-wrap"><table class="dt" style="width:' + total + 'px"><colgroup>';
+      widths.forEach(function (w) { html += '<col style="width:' + w + 'px">'; });
+      html += '</colgroup><thead><tr>';
+      cols.forEach(function (c, ci) {
+        var on = filters[c.key] && filters[c.key].size;
+        var sortMark = sort.key === c.key ? (sort.dir > 0 ? '▲' : '▼') : '';
+        html += '<th data-ci="' + ci + '"><div class="th-in">'
+          + '<span class="th-lb" data-sort="' + esc(c.key) + '">' + esc(c.label) + (sortMark ? ' <i class="sort">' + sortMark + '</i>' : '') + '</span>'
+          + (c.type === 'index' || c.type === 'act' || c.type === 'file' ? '' : '<button class="fn' + (on ? ' on' : '') + '" data-flt="' + esc(c.key) + '" title="筛选">▼</button>')
+          + '</div><span class="rz"></span></th>';
+      });
+      html += '</tr></thead><tbody>';
+
+      if (!list.length) {
+        html += '<tr><td colspan="' + cols.length + '" style="padding:26px;text-align:center;color:var(--ink-3);font-size:12.5px">'
+          + (rows.length ? '当前筛选没有匹配记录' : (opts.emptyText || '还没有数据，点「添加一行」或上传 Excel')) + '</td></tr>';
+      }
+      list.forEach(function (r) {
+        var ri = rows.indexOf(r);
+        html += '<tr data-ri="' + ri + '">';
+        cols.forEach(function (c) {
+          if (c.type === 'index') {
+            html += '<td class="idx">' + (ri + 1) + '</td>';
+          } else if (c.type === 'act') {
+            html += '<td class="act"><button data-del="' + ri + '" title="删除本行">✕</button></td>';
+          } else if (c.type === 'file') {
+            var f = r[c.key];
+            if (f && f.name) {
+              html += '<td class="filecell"><span class="fname" data-open="' + ri + '" data-k="' + esc(c.key) + '" title="'
+                + esc(f.name + ' · ' + sizeText(f.size)) + '">' + esc(f.name) + '</span>'
+                + '<button class="fx" data-clear="' + ri + '" data-k="' + esc(c.key) + '" title="删除附件">✕</button></td>';
+            } else {
+              html += '<td class="filecell"><span class="fadd" data-pick="' + ri + '" data-k="' + esc(c.key) + '">＋ 上传附件</span></td>';
+            }
+          } else if (c.type === 'long') {
+            var lv = val(r, c);
+            html += '<td><div class="cell-long' + (lv ? '' : ' empty') + '" data-long="' + ri + '" data-k="' + esc(c.key) + '" title="'
+              + esc(lv) + '">' + (lv ? esc(lv) : '点击填写…') + '</div></td>';
+          } else if (c.type === 'select') {
+            html += '<td><select data-ri="' + ri + '" data-k="' + esc(c.key) + '"><option value=""></option>';
+            (c.options || []).forEach(function (o) {
+              html += '<option value="' + esc(o) + '"' + (String(val(r, c)) === String(o) ? ' selected' : '') + '>' + esc(o) + '</option>';
+            });
+            html += '</select></td>';
+          } else {
+            html += '<td><input data-ri="' + ri + '" data-k="' + esc(c.key) + '" value="' + esc(val(r, c)) + '"'
+              + (c.placeholder ? ' placeholder="' + esc(c.placeholder) + '"' : '') + '></td>';
+          }
+        });
+        html += '</tr>';
+      });
+      html += '</tbody></table></div>';
+
+      var filtered = list.length !== rows.length;
+      html += '<div class="tbl-foot"><span class="info">共 <b>' + rows.length + '</b> 条'
+        + (filtered ? '，当前筛选 <b>' + list.length + '</b> 条' : '') + '</span>'
+        + '<span class="grow"></span>'
+        + (filtered ? '<button class="btn sm ghost" data-clearflt>清除筛选</button>' : '')
+        + '<button class="btn sm" data-addrow>+ 添加一行</button></div>';
+
+      host.innerHTML = html;
+      bind();
+
+      // 列宽总和小于容器时铺满，避免右侧留白
+      var tb = host.querySelector('table.dt');
+      var wrap = host.querySelector('.tbl-wrap');
+      if (tb && wrap && total <= wrap.clientWidth) tb.style.width = '100%';
+    }
+
+    function bind() {
+      // 编辑
+      host.querySelectorAll('input[data-k]').forEach(function (inp) {
+        inp.addEventListener('change', function () {
+          var r = rows[+inp.dataset.ri];
+          if (!r) return;
+          r[inp.dataset.k] = inp.value;
+          if (window.Store) window.Store.save();
+          onChange();
+        });
+      });
+      host.querySelectorAll('select[data-k]').forEach(function (sel) {
+        sel.addEventListener('change', function () {
+          var r = rows[+sel.dataset.ri];
+          if (!r) return;
+          r[sel.dataset.k] = sel.value;
+          if (window.Store) window.Store.save();
+          onChange();
+        });
+      });
+      // 附件
+      host.querySelectorAll('[data-pick]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var r = rows[+el.dataset.pick];
+          if (!r) return;
+          pickAttachment(function (f) {
+            r[el.dataset.k] = f;
+            if (window.Store) window.Store.save(true);
+            render(); onChange();
+            toast('附件已存到本机（' + sizeText(f.size) + '）');
+          });
+        });
+      });
+      host.querySelectorAll('[data-open]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var r = rows[+el.dataset.open];
+          if (r) openAttachment(r[el.dataset.k]);
+        });
+      });
+      host.querySelectorAll('[data-clear]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var r = rows[+el.dataset.clear];
+          if (!r) return;
+          global.ui.confirm({
+            title: '删除附件',
+            message: '要把「' + (r[el.dataset.k] && r[el.dataset.k].name || '这个附件') + '」删掉吗？',
+            tip: '只删附件，这一行的数据还在。想找回得靠之前导出的备份。',
+            danger: true,
+            yesText: '删除附件',
+            onYes: function () {
+              delete r[el.dataset.k];
+              if (window.Store) window.Store.save(true);
+              render(); onChange();
+              toast('附件已删除');
+            }
+          });
+        });
+      });
+      // 长文本：点开看全文 / 改
+      host.querySelectorAll('[data-long]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var r = rows[+el.dataset.long];
+          if (!r) return;
+          var col = cols.filter(function (c) { return c.key === el.dataset.k; })[0] || { label: '内容' };
+          global.ui.openTextEditor({
+            title: col.label,
+            value: r[col.key] || '',
+            onSave: function (txt) {
+              r[col.key] = txt;
+              if (window.Store) window.Store.save(true);
+              render(); onChange();
+            }
+          });
+        });
+      });
+      // 删除
+      host.querySelectorAll('[data-del]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var r = rows[+b.dataset.del];
+          if (!r) return;
+          var label = r.title || r.topic || r.tool || r.text || r.name || '这一行';
+          global.ui.confirm({
+            title: '删除这一行',
+            message: '确认删除「' + String(label).slice(0, 30) + '」？',
+            tip: '删掉就没了，除非从之前导出的备份里恢复。',
+            danger: true,
+            yesText: '删除',
+            onYes: function () {
+              rows.splice(rows.indexOf(r), 1);
+              if (window.Store) window.Store.save(true);
+              render(); onChange();
+              toast('已删除 1 行');
+            }
+          });
+        });
+      });
+      // 添加
+      var addBtn = host.querySelector('[data-addrow]');
+      if (addBtn) addBtn.addEventListener('click', function () {
+        var seed = opts.newRow ? opts.newRow() : {};
+        cols.forEach(function (c) {
+          if (c.key === 'date' && !seed.date) seed.date = window.Store ? window.Store.TODAY() : '';
+          if (c.type === 'select' && !seed[c.key] && c.options && c.key !== 'done') seed[c.key] = c.options[c.options.length - 1];
+        });
+        window.Store ? window.Store.addRow(rows, seed) : rows.push(seed);
+        render(); onChange();
+        var wrap = host.querySelector('.tbl-wrap');
+        if (wrap) wrap.scrollLeft = wrap.scrollWidth;
+        var inputs = host.querySelectorAll('tbody tr:last-child input');
+        if (inputs.length) inputs[0].focus();
+      });
+      // 排序
+      host.querySelectorAll('[data-sort]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          var k = el.dataset.sort;
+          if (sort.key !== k) { sort.key = k; sort.dir = 1; }
+          else if (sort.dir === 1) sort.dir = -1;
+          else { sort.key = null; sort.dir = 1; }
+          render();
+        });
+      });
+      // 筛选
+      host.querySelectorAll('[data-flt]').forEach(function (b) {
+        b.addEventListener('click', function (ev) {
+          ev.stopPropagation();
+          openFilter(b.dataset.flt, b);
+        });
+      });
+      var cf = host.querySelector('[data-clearflt]');
+      if (cf) cf.addEventListener('click', function () { filters = {}; render(); onChange(); });
+      // 列宽拖拽
+      host.querySelectorAll('th .rz').forEach(function (rz) {
+        rz.addEventListener('mousedown', function (ev) {
+          ev.preventDefault(); ev.stopPropagation();
+          var th = rz.parentNode, ci = +th.dataset.ci, startX = ev.clientX, w0 = widths[ci];
+          document.body.style.cursor = 'col-resize';
+          function mm(e) {
+            var w = Math.max(56, w0 + (e.clientX - startX));
+            widths[ci] = w;
+            var col = host.querySelectorAll('col')[ci];
+            if (col) col.style.width = w + 'px';
+            var tb = host.querySelector('table.dt');
+            if (tb) tb.style.width = widths.reduce(function (a, b) { return a + b; }, 0) + 'px';
+          }
+          function mu() {
+            document.removeEventListener('mousemove', mm);
+            document.removeEventListener('mouseup', mu);
+            document.body.style.cursor = '';
+          }
+          document.addEventListener('mousemove', mm);
+          document.addEventListener('mouseup', mu);
+        });
+      });
+    }
+
+    function openFilter(key, anchor) {
+      closeFilter();
+      var col = cols.filter(function (c) { return c.key === key; })[0];
+      if (!col) return;
+      var vals = {}, order = [];
+      rows.forEach(function (r) {
+        var v = String(r[key] == null ? '' : r[key]);
+        if (!(v in vals)) { vals[v] = 0; order.push(v); }
+        vals[v]++;
+      });
+      if (!order.length) order.push('');
+      var cur = filters[key];
+      var initSet = cur && cur.size ? Array.from(cur) : order.slice();
+
+      pop = document.createElement('div');
+      pop.className = 'flt-pop';
+      pop.innerHTML = '<div class="fp-head"><span>' + esc(col.label) + '</span><span data-x style="cursor:pointer">✕</span></div>'
+        + '<input class="input" style="padding:5px 8px;font-size:12px" placeholder="搜索…" data-q>'
+        + '<div class="fp-list">' + order.map(function (v) {
+          return '<label><input type="checkbox" value="' + esc(v) + '"' + (initSet.indexOf(v) > -1 ? ' checked' : '') + '>'
+            + '<span>' + (v === '' ? '（空白）' : esc(v)) + '</span>'
+            + '<em style="color:var(--ink-3);font-style:normal;font-size:11px">' + vals[v] + '</em></label>';
+        }).join('') + '</div>'
+        + '<div class="fp-foot"><button class="btn sm" data-all>全选</button>'
+        + '<button class="btn sm" data-none>清空</button>'
+        + '<span class="grow"></span><button class="btn sm primary" data-ok>确定</button></div>';
+      document.body.appendChild(pop);
+
+      var r = anchor.getBoundingClientRect();
+      var top = r.bottom + 6, left = Math.min(r.left - 150, window.innerWidth - 230);
+      pop.style.top = Math.max(8, Math.min(top, window.innerHeight - 320)) + 'px';
+      pop.style.left = Math.max(8, left) + 'px';
+
+      pop.querySelector('[data-x]').onclick = closeFilter;
+      pop.querySelector('[data-q]').oninput = function () {
+        var q = this.value.trim();
+        pop.querySelectorAll('.fp-list label').forEach(function (lb) {
+          lb.style.display = !q || lb.textContent.indexOf(q) > -1 ? '' : 'none';
+        });
+      };
+      pop.querySelector('[data-all]').onclick = function () {
+        pop.querySelectorAll('.fp-list input').forEach(function (i) { i.checked = true; });
+      };
+      pop.querySelector('[data-none]').onclick = function () {
+        pop.querySelectorAll('.fp-list input').forEach(function (i) { i.checked = false; });
+      };
+      pop.querySelector('[data-ok]').onclick = function () {
+        var sel = [];
+        pop.querySelectorAll('.fp-list input:checked').forEach(function (i) { sel.push(i.value); });
+        if (sel.length === order.length) delete filters[key];
+        else filters[key] = new Set(sel);
+        closeFilter(); render(); onChange();
+      };
+    }
+
+    function closeFilter() {
+      if (pop && pop.parentNode) pop.parentNode.removeChild(pop);
+      pop = null;
+    }
+    document.addEventListener('click', function (e) {
+      if (pop && !pop.contains(e.target)) closeFilter();
+    });
+
+    render();
+    return {
+      render: render,
+      setRows: function (r) { rows = r; render(); },
+      rows: function () { return rows; },
+      clearFilters: function () { filters = {}; render(); },
+      view: view
+    };
+  }
+
+  global.toast = toast;
+  global.Excel = Excel;
+  global.DataTable = DataTable;
+  global.openAttachment = openAttachment;
+  global.pickAttachment = pickAttachment;
+})(window);
+
+</script>
+<script>
+/* page-home.js */
+/* ================= 首页 ================= */
+(function (g) {
+  'use strict';
+  var S = g.Store, ui = g.ui;
+  var COLORS = { gzh: '#2f7a5b', sph: '#3f7fa8', tools: '#b4763a', exercise: '#6a8f3a', tcm: '#8a5f8f' };
+  var monthCursor = null;
+
+  function pageHome(view) {
+    render();
+
+    function render() {
+      var s = S.state, today = S.TODAY();
+      var todo = s.checklist.today.filter(function (r) { return r.text; });
+      var undone = todo.filter(function (r) { return !r.done; });
+      var doneN = todo.length - undone.length;
+      var ws = S.weekStat();
+
+      var html = '<div class="home-grid">';
+
+      /* ---- 今日待办 ---- */
+      html += '<section class="panel" id="p-todo">'
+        + '<div class="panel-head"><h3>今日待办 ' + ui.count(undone.length) + '</h3>'
+        + '<span class="sub">来自每日清单 · ' + today + '</span><span class="grow"></span>'
+        + '<button class="btn sm ghost" data-act="go-checklist">去清单</button></div>';
+
+      if (!todo.length) {
+        html += '<div class="todo-empty">今天还没有待办。<br>在下面直接输入，或去「每日清单」批量录入。</div>';
+      } else {
+        html += '<ul class="todo-list">';
+        todo.slice().sort(function (a, b) { return (a.done ? 1 : 0) - (b.done ? 1 : 0); }).forEach(function (r) {
+          html += '<li class="todo-item' + (r.done ? ' done' : '') + '" data-tid="' + r.id + '">'
+            + '<button class="chk" data-toggle="' + r.id + '">✓</button>'
+            + '<span class="txt">' + ui.esc(r.text) + '</span></li>';
+        });
+        html += '</ul>';
+        html += '<div style="flex:1"></div>';
+        if (doneN) {
+          html += '<div class="stat-strip" style="border-bottom:none"><div>已完成 <b>' + doneN + '</b>项</div><div>未完成 <b>' + undone.length + '</b>项</div></div>';
+        }
+      }
+      html += '<div class="quick-add"><input class="input" id="quickTodo" placeholder="加一条待办，回车保存">'
+        + '<button class="btn primary" data-act="quick-add">添加</button></div>';
+      html += '</section>';
+
+      /* ---- 日历 ---- */
+      html += '<section class="panel" id="p-cal">' + calHTML() + '<div id="dayDetail"></div></section>';
+      html += '</div>';
+
+      /* ---- 本周成果 ---- */
+      var wk = ws.week;
+      var wkLabel = wk[0].slice(5).replace('-', '/') + ' – ' + wk[6].slice(5).replace('-', '/');
+      var charts = [
+        { k: 'gzh', t: '公众号成文', v: ws.gzh, hint: '本周有产出的天数' },
+        { k: 'sph', t: '视频号成文', v: ws.sph, hint: '本周有产出的天数' },
+        { k: 'tools', t: '工具入库', v: ws.tools, hint: '本周新增工具天数' },
+        { k: 'exercise', t: '锻炼', v: ws.exercise, hint: '本周打卡天数' },
+        { k: 'tcm', t: '中医', v: ws.tcm, hint: '本周学习天数' }
+      ];
+      html += '<section class="panel" style="margin-top:14px">'
+        + '<div class="panel-head"><h3>本周成果</h3><span class="sub">' + wkLabel + ' · 每周七天</span>'
+        + '<span class="grow"></span><span class="sub">环内为「有记录天数 / 7」</span></div>'
+        + '<div class="panel-body"><div class="chart-row">';
+      charts.forEach(function (c) {
+        html += '<div class="chart-card">'
+          + '<div class="tag">' + c.t + '</div>'
+          + ui.donut(c.v, 7, COLORS[c.k])
+          + '<div class="hint">' + (c.v === 0 ? '本周还没开始' : '差 ' + (7 - c.v) + ' 天满勤') + '</div>'
+          + '</div>';
+      });
+      html += '</div></div></section>';
+
+      /* ---- 风格选择 ---- */
+      var themes = [
+        { id: 'green', n: '竹青', d: '默认 · 浅绿', sw: ['#2f7a5b', '#8cc9a5', '#e6f2ea'] },
+        { id: 'blue', n: '藏青', d: '商务蓝', sw: ['#1f4e79', '#5f90b8', '#e7eef6'] },
+        { id: 'ink', n: '墨灰', d: '中性深灰', sw: ['#37474f', '#7b8b93', '#eceff1'] },
+        { id: 'sand', n: '宣纸', d: '暖米', sw: ['#8a6a3f', '#c0a077', '#f3ece0'] }
+      ];
+      html += '<section class="panel" style="margin-top:14px">'
+        + '<div class="panel-head"><h3>界面风格</h3><span class="sub">选中即生效，自动记住</span></div>'
+        + '<div class="panel-body"><div class="theme-grid">';
+      themes.forEach(function (t) {
+        html += '<button class="theme-card' + (s.theme === t.id ? ' on' : '') + '" data-theme="' + t.id + '">'
+          + '<div class="sw">' + t.sw.map(function (c) { return '<i style="background:' + c + '"></i>'; }).join('') + '</div>'
+          + '<b>' + t.n + '</b><span>' + t.d + '</span></button>';
+      });
+      html += '</div></div></section>';
+
+      view.innerHTML = html;
+      bind();
+    }
+
+    function calHTML() {
+      var base = monthCursor || new Date();
+      var y = base.getFullYear(), m = base.getMonth();
+      var firstDow = (new Date(y, m, 1).getDay() + 6) % 7;
+      var days = new Date(y, m + 1, 0).getDate();
+      var today = S.TODAY();
+
+      var h = '<div class="cal-head"><span class="m">' + y + ' 年 ' + (m + 1) + ' 月</span>'
+        + '<span class="grow"></span>'
+        + '<button class="btn sm ghost" data-act="cal-prev">‹</button>'
+        + '<button class="btn sm ghost" data-act="cal-today">今</button>'
+        + '<button class="btn sm ghost" data-act="cal-next">›</button></div>';
+      h += '<div class="cal-grid">';
+      ['一', '二', '三', '四', '五', '六', '日'].forEach(function (d) {
+        h += '<div class="cal-dow">' + d + '</div>';
+      });
+      for (var i = 0; i < firstDow; i++) h += '<div class="cal-cell blank"></div>';
+      for (var d = 1; d <= days; d++) {
+        var ds = y + '-' + (m + 1 < 10 ? '0' : '') + (m + 1) + '-' + (d < 10 ? '0' : '') + d;
+        var st = S.dayStat(ds);
+        var dots = '';
+        if (st.total) dots += '<i></i>';
+        if (st.checklist) dots += '<i class="b"></i>';
+        h += '<div class="cal-cell' + (ds === today ? ' today' : '') + '" data-day="' + ds + '">'
+          + '<span>' + d + '</span><span class="dots">' + dots + '</span></div>';
+      }
+      h += '</div>';
+      return h;
+    }
+
+    function bind() {
+      var s = S.state;
+      // 待办勾选
+      view.querySelectorAll('[data-toggle]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var r = s.checklist.today.filter(function (x) { return x.id === b.dataset.toggle; })[0];
+          if (!r) return;
+          r.done = !r.done;
+          S.save(true); S.emit();
+          render();
+        });
+      });
+      // 快速添加
+      var inp = view.querySelector('#quickTodo');
+      function addQuick() {
+        var v = (inp.value || '').trim();
+        if (!v) return;
+        s.checklist.today.push({ id: g.uid(), date: S.TODAY(), text: v, done: false });
+        inp.value = '';
+        S.save(true); S.emit();
+        render();
+      }
+      if (inp) {
+        inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') addQuick(); });
+        view.querySelector('[data-act="quick-add"]').addEventListener('click', addQuick);
+      }
+      var go = view.querySelector('[data-act="go-checklist"]');
+      if (go) go.addEventListener('click', function () { g.App.go('checklist'); });
+
+      // 日历
+      view.querySelector('[data-act="cal-prev"]').addEventListener('click', function () {
+        var b = monthCursor || new Date();
+        monthCursor = new Date(b.getFullYear(), b.getMonth() - 1, 1); render();
+      });
+      view.querySelector('[data-act="cal-next"]').addEventListener('click', function () {
+        var b = monthCursor || new Date();
+        monthCursor = new Date(b.getFullYear(), b.getMonth() + 1, 1); render();
+      });
+      view.querySelector('[data-act="cal-today"]').addEventListener('click', function () {
+        monthCursor = new Date(); render();
+      });
+      view.querySelectorAll('[data-day]').forEach(function (c) {
+        c.addEventListener('click', function () {
+          view.querySelectorAll('[data-day]').forEach(function (x) { x.classList.remove('sel'); });
+          c.classList.add('sel');
+          showDay(c.dataset.day);
+        });
+      });
+
+      // 主题
+      view.querySelectorAll('[data-theme]').forEach(function (b) {
+        b.addEventListener('click', function () { S.setTheme(b.dataset.theme); render(); });
+      });
+    }
+
+    function showDay(ds) {
+      var box = view.querySelector('#dayDetail');
+      if (!box) return;
+      var s = S.state;
+      var lines = [];
+      s.gzh.arts.forEach(function (r) { if ((r.date || r._d) === ds) lines.push(['公众号成文', r.title]); });
+      s.sph.arts.forEach(function (r) { if ((r.date || r._d) === ds) lines.push(['视频号成文', r.topic]); });
+      s.tools.lib.forEach(function (r) { if (r._d === ds) lines.push(['工具入库', r.tool]); });
+      s.exercise.lib.forEach(function (r) { if (r.date === ds) lines.push(['锻炼', r.name + ' ' + (r.duration || '') + ' 分钟']); });
+      s.tcm.lib.forEach(function (r) { if (r.date === ds) lines.push(['中医', r.name + ' ' + (r.duration || '') + ' 分钟']); });
+      s.checklist.lib.forEach(function (r) { if (r.date === ds) lines.push(['清单', (r.done ? '✓ ' : '○ ') + r.text]); });
+      s.checklist.today.forEach(function (r) { if (r.date === ds && r.text) lines.push(['清单', (r.done ? '✓ ' : '○ ') + r.text]); });
+
+      box.innerHTML = '<div style="padding:10px 14px 14px;border-top:1px solid var(--line-2)">'
+        + '<div style="font-size:12.5px;color:var(--ink-3);margin-bottom:6px">' + ds + ' 记录</div>'
+        + (lines.length ? lines.map(function (l) {
+          return '<div style="font-size:12.5px;padding:3px 0"><span style="color:var(--ink-3);margin-right:8px">' + l[0] + '</span>' + ui.esc(l[1]) + '</div>';
+        }).join('') : '<div style="font-size:12.5px;color:var(--ink-3)">这天没有记录</div>')
+        + '</div>';
+    }
+  }
+
+  g.PAGES = g.PAGES || {};
+  g.PAGES.home = { label: '首页', render: pageHome };
+  g.THEME_COLORS = COLORS;
+})(window);
+
+</script>
+<script>
+/* page-content.js */
+/* ================= 公众号选题 / 视频号选题 / 工具类 ================= */
+(function (g) {
+  'use strict';
+  var S = g.Store, ui = g.ui, X = g.Excel, DT = g.DataTable;
+
+  function setCnt(view, key, n) {
+    var el = view.querySelector('[data-cnt="' + key + '"]');
+    if (el) el.textContent = n;
+  }
+
+  function appendRows(arr, incoming, pk) {
+    var exist = {};
+    arr.forEach(function (r) { exist[String(r[pk] == null ? '' : r[pk]).trim()] = 1; });
+    var added = 0, dup = 0;
+    incoming.forEach(function (o) {
+      var k = String(o[pk] == null ? '' : o[pk]).trim();
+      if (k && exist[k]) { dup++; return; }
+      if (k) exist[k] = 1;
+      o.id = g.uid();
+      if (!o._d) o._d = S.TODAY();
+      arr.push(o);
+      added++;
+    });
+    return { added: added, dup: dup };
+  }
+
+  /* 4 条速记槽共用绑定 */
+  function bindSlots(view, arr, date, opts) {
+    view.querySelectorAll('[data-slot-in]').forEach(function (inp) {
+      inp.addEventListener('change', function () {
+        var slot = +inp.dataset.slotIn;
+        var rec = ui.ensureSlot(arr, date, slot);
+        rec.text = inp.value;
+        if (rec.text.trim() && (rec.state === 'dead' || rec.state === 'moved')) rec.state = 'live';
+        S.save();
+        if (opts && opts.onInput) opts.onInput(rec);
+      });
+    });
+    view.querySelectorAll('[data-mv]').forEach(function (b) {
+      b.addEventListener('click', function () { opts.onMove(+b.dataset.mv); });
+    });
+    view.querySelectorAll('[data-kl]').forEach(function (b) {
+      b.addEventListener('click', function () { opts.onKill(+b.dataset.kl); });
+    });
+    view.querySelectorAll('[data-add]').forEach(function (b) {
+      b.addEventListener('click', function () { opts.onAdd(); });
+    });
+  }
+
+  /* ============================================================
+     公众号选题
+     ============================================================ */
+  var GZH_POOL = [
+    { key: 'no', label: '序号', type: 'index', width: 56 },
+    { key: 'title', label: '话题标题', width: 260 },
+    { key: 'section', label: '栏目', width: 100 },
+    { key: 'kind', label: '类型', width: 96 },
+    { key: 'hot', label: '热点依据', width: 190 },
+    { key: 'burst', label: '爆点逻辑', width: 200 },
+    { key: 'reader', label: '目标读者', width: 110 },
+    { key: 'sphAngle', label: '视频号改编角度', width: 190 },
+    { key: 'category', label: '类别', width: 108 },
+    { key: 'source', label: '来源文件', width: 140 },
+    { key: 'date', label: '日期', width: 108 },
+    { key: 'done', label: '是否成文', type: 'select', options: ['淘汰', '成文'], width: 108 },
+    { key: 'act', label: '', type: 'act', width: 42 }
+  ];
+  var GZH_ARTS = [
+    { key: 'no', label: '序号', type: 'index', width: 56 },
+    { key: 'title', label: '标题', width: 300 },
+    { key: 'toolName', label: '工具名称', width: 160 },
+    { key: 'toolPush', label: '工具推送', type: 'select', options: ['是', '否'], width: 96 },
+    { key: 'sphTopic', label: '视频号话题', type: 'select', options: ['是', '否'], width: 108 },
+    { key: 'date', label: '日期', width: 108 },
+    { key: 'act', label: '', type: 'act', width: 42 }
+  ];
+
+  function pageGzh(view) {
+    var poolTbl, artsTbl;
+    paint();
+
+    function paint() {
+      var s = S.state, today = S.TODAY();
+      var insp = ui.getSlots(s.gzh.insp, today, 4);
+      var draft = ui.getSlots(s.gzh.artsDraft, today, 4);
+      var artsToday = s.gzh.arts.filter(function (r) { return (r.date || r._d) === today; });
+      var liveInsp = insp.filter(function (r) { return r.text.trim() && r.state === 'live'; }).length;
+
+      var html = '<div class="duo">';
+
+      /* 今日灵感 */
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>今日灵感 <span class="count" data-cnt="gzh-insp">' + liveInsp + '</span></h3>'
+        + '<span class="sub">' + today + '</span><span class="grow"></span>'
+        + '<button class="btn sm ghost" data-add="1">+ 加一条</button></div>'
+        + '<div class="panel-body"><p class="slot-hint">随手记，写完点「归选题库」正式入库，或点「淘汰」划掉。</p>'
+        + '<div class="slot-list">';
+      insp.forEach(function (r, i) {
+        var acts = r.state === 'live'
+          ? '<button class="mini ok" data-mv="' + i + '">归选题库</button><button class="mini no" data-kl="' + i + '">淘汰</button>'
+          : '<button class="mini" data-kl="' + i + '">' + (r.state === 'moved' ? '已归库' : '已淘汰') + '</button>';
+        html += ui.slotRow(i, r, acts);
+      });
+      html += '</div></div></section>';
+
+      /* 今日成文 */
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>今日成文 <span class="count" data-cnt="gzh-arts">' + s.gzh.arts.length + '</span></h3>'
+        + '<span class="sub">今日新成 ' + artsToday.length + ' 篇</span><span class="grow"></span>'
+        + '<div class="btnbar">'
+        + ui.btn('up-arts', '上传 Excel')
+        + ui.btn('ref-arts', '刷新')
+        + ui.btn('save-arts', '保存')
+        + ui.btn('push-sph', '推送视频号话题')
+        + ui.btn('push-tool', '推送工具')
+        + ui.btn('down-arts', '下载 Excel')
+        + '</div></div>'
+        + '<div class="panel-body" style="padding-bottom:8px"><p class="slot-hint">上面 4 条快速录入，回车即存入下方成文库；下面表格可直接编辑。</p><div class="slot-list">';
+      draft.forEach(function (r, i) {
+        var acts = '<button class="mini ok" data-draft-add="' + i + '">存入</button>';
+        html += ui.slotRow(i, r, acts, 'draft-in');
+      });
+      html += '</div></div><div id="gzhArtsTable"></div></section>';
+
+      html += '</div>';
+
+      /* 选题库 */
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>选题库 <span class="count" data-cnt="gzh-pool">' + s.gzh.pool.length + '</span></h3>'
+        + '<span class="sub">表头可拖拽调宽 · ▼ 筛选 · 改「是否成文」为成文后点归档</span><span class="grow"></span>'
+        + '<div class="btnbar">'
+        + ui.btn('up-pool', '上传 Excel')
+        + ui.btn('archive', '归档成文', 'primary')
+        + ui.btn('ref-pool', '刷新')
+        + ui.btn('save-pool', '保存')
+        + ui.btn('down-pool', '下载 Excel')
+        + '</div></div><div id="gzhPoolTable"></div></section>';
+
+      view.innerHTML = html;
+      mount();
+    }
+
+    function mount() {
+      var s = S.state;
+      poolTbl = new DT(view.querySelector('#gzhPoolTable'), {
+        columns: GZH_POOL, rows: s.gzh.pool, emptyText: '选题库是空的，上传 Excel 或从「今日灵感」归库',
+        onChange: function () { setCnt(view, 'gzh-pool', s.gzh.pool.length); S.emit(); }
+      });
+      artsTbl = new DT(view.querySelector('#gzhArtsTable'), {
+        columns: GZH_ARTS, rows: s.gzh.arts,
+        emptyText: '还没有成文记录',
+        onChange: function () { setCnt(view, 'gzh-arts', s.gzh.arts.length); S.emit(); }
+      });
+
+      // 灵感槽绑定
+      bindSlots(view, s.gzh.insp, S.TODAY(), {
+        onMove: function (i) {
+          var rec = ui.getSlots(s.gzh.insp, S.TODAY(), 4)[i];
+          if (!rec.text.trim()) return g.toast('先写内容再归库');
+          s.gzh.pool.push({ id: g.uid(), _d: S.TODAY(), title: rec.text, date: S.TODAY(), done: '' });
+          rec.state = 'moved';
+          S.save(true); paint();
+          g.toast('已归入选题库');
+        },
+        onKill: function (i) {
+          var rec = ui.getSlots(s.gzh.insp, S.TODAY(), 4)[i];
+          rec.state = rec.state === 'dead' ? 'live' : 'dead';
+          S.save(true); paint();
+        },
+        onAdd: function () {
+          s.gzh.insp.push({ id: g.uid(), date: S.TODAY(), slot: ui.getSlots(s.gzh.insp, S.TODAY(), 4).length, text: '', state: 'live' });
+          S.save(true); paint();
+        }
+      });
+
+      // 成文快速录入
+      view.querySelectorAll('[data-draft-in]').forEach(function (inp) {
+        inp.addEventListener('change', function () {
+          var rec = ui.ensureSlot(s.gzh.artsDraft, S.TODAY(), +inp.dataset.draftIn);
+          rec.text = inp.value;
+          S.save();
+        });
+        inp.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') addDraft(+inp.dataset.draftIn);
+        });
+      });
+      view.querySelectorAll('[data-draft-add]').forEach(function (b) {
+        b.addEventListener('click', function () { addDraft(+b.dataset.draftAdd); });
+      });
+
+      bindActions();
+    }
+
+    function addDraft(i) {
+      var s = S.state, today = S.TODAY();
+      var arr = s.gzh.artsDraft;
+      var rec = arr.filter(function (x) { return x.date === today && x.slot === i; })[0];
+      var txt = rec && rec.text ? rec.text.trim() : '';
+      if (!txt) return g.toast('先写标题');
+      s.gzh.arts.push({ id: g.uid(), _d: today, date: today, title: txt, toolName: '', toolPush: '否', sphTopic: '否' });
+      rec.text = '';
+      S.save(true); paint();
+      g.toast('已存入成文库');
+    }
+
+    function bindActions() {
+      var s = S.state;
+      var q = function (act) { return view.querySelector('[data-act="' + act + '"]'); };
+      var on = function (act, fn) { var b = q(act); if (b) b.addEventListener('click', fn); };
+
+      on('up-pool', function () {
+        X.pick(function (res) {
+          var r = X.mapRows(res, GZH_POOL, function (m) {
+            return appendRows(s.gzh.pool, m, 'title');
+          });
+          S.save(true); paint();
+          g.toast('导入 ' + r.added + ' 条' + (r.dup ? '，跳过重复 ' + r.dup + ' 条' : ''));
+        });
+      });
+      on('up-arts', function () {
+        X.pick(function (res) {
+          var r = X.mapRows(res, GZH_ARTS, function (m) {
+            return appendRows(s.gzh.arts, m, 'title');
+          });
+          S.save(true); paint();
+          g.toast('导入 ' + r.added + ' 条' + (r.dup ? '，跳过重复 ' + r.dup + ' 条' : ''));
+        });
+      });
+      on('ref-pool', function () { S.load(); paint(); g.toast('已刷新'); });
+      on('ref-arts', function () { S.load(); paint(); g.toast('已刷新'); });
+      on('save-pool', function () { S.save(true); g.toast('已保存到本机'); });
+      on('save-arts', function () { S.save(true); g.toast('已保存到本机'); });
+      on('down-pool', function () {
+        X.download(s.gzh.pool, GZH_POOL, '公众号选题库_' + S.TODAY());
+      });
+      on('down-arts', function () {
+        X.download(s.gzh.arts, GZH_ARTS, '公众号成文库_' + S.TODAY());
+      });
+      on('archive', function () {
+        var today = S.TODAY();
+        var hit = s.gzh.pool.filter(function (r) { return r.done === '成文'; });
+        if (!hit.length) return g.toast('没有标记为「成文」的选题');
+        hit.forEach(function (r) {
+          s.gzh.arts.push({
+            id: g.uid(), _d: today, date: today,
+            title: r.title || '', toolName: '', toolPush: '否', sphTopic: '否', fromPool: r.id
+          });
+        });
+        s.gzh.pool = s.gzh.pool.filter(function (r) { return r.done !== '成文'; });
+        S.save(true); paint();
+        g.toast('已归档 ' + hit.length + ' 条到成文库');
+      });
+      on('push-sph', function () {
+        var today = S.TODAY(), n = 0, skip = 0;
+        var exist = {};
+        s.sph.pool.forEach(function (r) { exist[(r.topic || '').trim()] = 1; });
+        s.gzh.arts.forEach(function (r) {
+          if (r.sphTopic !== '是' || r.pushedSph) return;
+          var t = (r.title || '').trim();
+          if (!t) return;
+          if (exist[t]) { skip++; r.pushedSph = true; return; }
+          s.sph.pool.push({ id: g.uid(), _d: today, topic: t, script: '', copyTitle: '', tool: r.toolName || '', done: '' });
+          exist[t] = 1; r.pushedSph = true; n++;
+        });
+        S.save(true); paint();
+        g.toast(n ? '已推送 ' + n + ' 条到视频号选题库' + (skip ? '（跳过重复 ' + skip + '）' : '') : '没有新的可推送项（「视频号话题」需为「是」）');
+      });
+      on('push-tool', function () {
+        var today = S.TODAY(), n = 0, skip = 0;
+        var exist = {};
+        s.tools.lib.forEach(function (r) { exist[(r.tool || '') + '|' + (r.gzhTopic || '')] = 1; });
+        s.gzh.arts.forEach(function (r) {
+          if (r.toolPush !== '是' || r.pushedTool) return;
+          var t = (r.title || '').trim(), tn = (r.toolName || '').trim();
+          if (!t) return;
+          var k = tn + '|' + t;
+          if (exist[k]) { skip++; r.pushedTool = true; return; }
+          s.tools.lib.push({
+            id: g.uid(), _d: today,
+            sphTopic: r.sphTopic === '是' ? t : '',
+            gzhTopic: t, tool: tn || '待补工具名', category: '', times: '1'
+          });
+          exist[k] = 1; r.pushedTool = true; n++;
+        });
+        S.save(true); paint();
+        g.toast(n ? '已推送 ' + n + ' 条到工具库' + (skip ? '（跳过重复 ' + skip + '）' : '') : '没有新的可推送项（「工具推送」需为「是」）');
+      });
+    }
+  }
+
+  /* ============================================================
+     视频号选题
+     ============================================================ */
+  var SPH_POOL = [
+    { key: 'no', label: '序号', type: 'index', width: 56 },
+    { key: 'topic', label: '话题', width: 250 },
+    { key: 'script', label: '脚本', type: 'long', width: 280 },
+    { key: 'copyTitle', label: '文案标题', width: 190 },
+    { key: 'tool', label: '工具', width: 140 },
+    { key: 'done', label: '是否已成文', type: 'select', options: ['淘汰', '成文'], width: 118 },
+    { key: 'act', label: '', type: 'act', width: 42 }
+  ];
+  var SPH_ARTS = [
+    { key: 'no', label: '序号', type: 'index', width: 56 },
+    { key: 'topic', label: '话题', width: 230 },
+    { key: 'script', label: '脚本', type: 'long', width: 280 },
+    { key: 'copyTitle', label: '文案标题', width: 190 },
+    { key: 'tool', label: '工具', width: 130 },
+    { key: 'published', label: '是否已发布', type: 'select', options: ['已发布', '未发布'], width: 118 },
+    { key: 'date', label: '日期', width: 108 },
+    { key: 'act', label: '', type: 'act', width: 42 }
+  ];
+
+  function pageSph(view) {
+    paint();
+
+    function paint() {
+      var s = S.state, today = S.TODAY();
+      var insp = ui.getSlots(s.sph.insp, today, 4);
+      var draft = ui.getSlots(s.sph.artsDraft, today, 4);
+      var artsToday = s.sph.arts.filter(function (r) { return (r.date || r._d) === today; });
+      var liveInsp = insp.filter(function (r) { return r.text.trim() && r.state === 'live'; }).length;
+
+      var html = '<div class="duo">';
+
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>今日灵感 <span class="count" data-cnt="sph-insp">' + liveInsp + '</span></h3>'
+        + '<span class="sub">' + today + '</span><span class="grow"></span>'
+        + '<button class="btn sm ghost" data-add="1">+ 加一条</button></div>'
+        + '<div class="panel-body"><p class="slot-hint">口播点子先记下来，再决定归库还是淘汰。</p><div class="slot-list">';
+      insp.forEach(function (r, i) {
+        var acts = r.state === 'live'
+          ? '<button class="mini ok" data-mv="' + i + '">归选题库</button><button class="mini no" data-kl="' + i + '">淘汰</button>'
+          : '<button class="mini" data-kl="' + i + '">' + (r.state === 'moved' ? '已归库' : '已淘汰') + '</button>';
+        html += ui.slotRow(i, r, acts);
+      });
+      html += '</div></div></section>';
+
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>今日成文 <span class="count" data-cnt="sph-arts">' + s.sph.arts.length + '</span></h3>'
+        + '<span class="sub">今日新成 ' + artsToday.length + ' 条</span><span class="grow"></span>'
+        + '<div class="btnbar">'
+        + ui.btn('up-arts', '上传 Excel')
+        + ui.btn('ref-arts', '刷新')
+        + ui.btn('save-arts', '保存')
+        + ui.btn('down-arts', '下载 Excel')
+        + '</div></div>'
+        + '<div class="panel-body" style="padding-bottom:8px"><p class="slot-hint">公众号推过来的话题会出现在下面表格里；也可在表格里直接补脚本。</p><div class="slot-list">';
+      draft.forEach(function (r, i) {
+        html += ui.slotRow(i, r, '<button class="mini ok" data-draft-add="' + i + '">存入</button>', 'draft-in');
+      });
+      html += '</div></div><div id="sphArtsTable"></div></section></div>';
+
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>选题库 <span class="count" data-cnt="sph-pool">' + s.sph.pool.length + '</span></h3>'
+        + '<span class="sub">表头可拖拽调宽 · ▼ 筛选 · 标记成文后点归档</span><span class="grow"></span>'
+        + '<div class="btnbar">'
+        + ui.btn('up-pool', '上传 Excel')
+        + ui.btn('archive', '归档成文', 'primary')
+        + ui.btn('ref-pool', '刷新')
+        + ui.btn('save-pool', '保存')
+        + ui.btn('down-pool', '下载 Excel')
+        + '</div></div><div id="sphPoolTable"></div></section>';
+
+      view.innerHTML = html;
+      mount();
+    }
+
+    function mount() {
+      var s = S.state;
+      new DT(view.querySelector('#sphPoolTable'), {
+        columns: SPH_POOL, rows: s.sph.pool, emptyText: '选题库是空的',
+        onChange: function () { setCnt(view, 'sph-pool', s.sph.pool.length); S.emit(); }
+      });
+      new DT(view.querySelector('#sphArtsTable'), {
+        columns: SPH_ARTS, rows: s.sph.arts, emptyText: '还没有成文记录',
+        onChange: function () { setCnt(view, 'sph-arts', s.sph.arts.length); S.emit(); }
+      });
+
+      bindSlots(view, s.sph.insp, S.TODAY(), {
+        onMove: function (i) {
+          var rec = ui.getSlots(s.sph.insp, S.TODAY(), 4)[i];
+          if (!rec.text.trim()) return g.toast('先写内容再归库');
+          s.sph.pool.push({ id: g.uid(), _d: S.TODAY(), topic: rec.text, script: '', copyTitle: '', tool: '', done: '' });
+          rec.state = 'moved';
+          S.save(true); paint();
+          g.toast('已归入选题库');
+        },
+        onKill: function (i) {
+          var rec = ui.getSlots(s.sph.insp, S.TODAY(), 4)[i];
+          rec.state = rec.state === 'dead' ? 'live' : 'dead';
+          S.save(true); paint();
+        },
+        onAdd: function () {
+          s.sph.insp.push({ id: g.uid(), date: S.TODAY(), slot: ui.getSlots(s.sph.insp, S.TODAY(), 4).length, text: '', state: 'live' });
+          S.save(true); paint();
+        }
+      });
+
+      view.querySelectorAll('[data-draft-in]').forEach(function (inp) {
+        inp.addEventListener('change', function () {
+          var rec = ui.ensureSlot(s.sph.artsDraft, S.TODAY(), +inp.dataset.draftIn);
+          rec.text = inp.value;
+          S.save();
+        });
+        inp.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter') {
+            var bb = view.querySelector('[data-draft-add="' + inp.dataset.draftIn + '"]');
+            if (bb) bb.click();
+          }
+        });
+      });
+
+      view.querySelectorAll('[data-draft-add]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var today = S.TODAY();
+          var rec = s.sph.artsDraft.filter(function (x) { return x.date === today && x.slot === +b.dataset.draftAdd; })[0];
+          var txt = rec && rec.text ? rec.text.trim() : '';
+          if (!txt) return g.toast('先写话题');
+          s.sph.arts.push({ id: g.uid(), _d: today, date: today, topic: txt, script: '', copyTitle: '', tool: '', published: '未发布' });
+          rec.text = '';
+          S.save(true); paint();
+          g.toast('已存入成文库');
+        });
+      });
+
+      var on = function (act, fn) { var b = view.querySelector('[data-act="' + act + '"]'); if (b) b.addEventListener('click', fn); };
+      on('up-pool', function () {
+        X.pick(function (res) {
+          var r = X.mapRows(res, SPH_POOL, function (m) { return appendRows(s.sph.pool, m, 'topic'); });
+          S.save(true); paint();
+          g.toast('导入 ' + r.added + ' 条' + (r.dup ? '，跳过重复 ' + r.dup + ' 条' : ''));
+        });
+      });
+      on('up-arts', function () {
+        X.pick(function (res) {
+          var r = X.mapRows(res, SPH_ARTS, function (m) { return appendRows(s.sph.arts, m, 'topic'); });
+          S.save(true); paint();
+          g.toast('导入 ' + r.added + ' 条' + (r.dup ? '，跳过重复 ' + r.dup + ' 条' : ''));
+        });
+      });
+      on('ref-pool', function () { S.load(); paint(); g.toast('已刷新'); });
+      on('ref-arts', function () { S.load(); paint(); g.toast('已刷新'); });
+      on('save-pool', function () { S.save(true); g.toast('已保存到本机'); });
+      on('save-arts', function () { S.save(true); g.toast('已保存到本机'); });
+      on('down-pool', function () { X.download(s.sph.pool, SPH_POOL, '视频号选题库_' + S.TODAY()); });
+      on('down-arts', function () { X.download(s.sph.arts, SPH_ARTS, '视频号成文库_' + S.TODAY()); });
+      on('archive', function () {
+        var today = S.TODAY();
+        var hit = s.sph.pool.filter(function (r) { return r.done === '成文'; });
+        if (!hit.length) return g.toast('没有标记为「成文」的选题');
+        hit.forEach(function (r) {
+          s.sph.arts.push({
+            id: g.uid(), _d: today, date: today, topic: r.topic || '', script: r.script || '',
+            copyTitle: r.copyTitle || '', tool: r.tool || '', published: '未发布'
+          });
+        });
+        s.sph.pool = s.sph.pool.filter(function (r) { return r.done !== '成文'; });
+        S.save(true); paint();
+        g.toast('已归档 ' + hit.length + ' 条到成文库');
+      });
+    }
+  }
+
+  /* ============================================================
+     工具类
+     ============================================================ */
+  var TOOL_LIB = [
+    { key: 'no', label: '序号', type: 'index', width: 56 },
+    { key: 'sphTopic', label: '视频号话题', width: 220 },
+    { key: 'gzhTopic', label: '公众号话题', width: 220 },
+    { key: 'tool', label: '工具', width: 150 },
+    { key: 'category', label: '类别', width: 110 },
+    { key: 'times', label: '推广次数', width: 100 },
+    { key: 'file', label: '附件', type: 'file', width: 190 },
+    { key: 'act', label: '', type: 'act', width: 42 }
+  ];
+
+  function pageTools(view) {
+    paint();
+
+    function paint() {
+      var s = S.state, today = S.TODAY();
+      var insp = ui.getSlots(s.tools.insp, today, 4);
+      var liveInsp = insp.filter(function (r) { return r.text.trim() && r.state === 'live'; }).length;
+      var month = today.slice(0, 7);
+      var mNew = s.tools.lib.filter(function (r) { return (r._d || '').slice(0, 7) === month; }).length;
+      var totalTimes = s.tools.lib.reduce(function (a, r) { return a + (parseFloat(r.times) || 0); }, 0);
+
+      var html = '<div class="duo">';
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>今日灵感 <span class="count" data-cnt="tool-insp">' + liveInsp + '</span></h3>'
+        + '<span class="sub">' + today + '</span><span class="grow"></span>'
+        + '<button class="btn sm ghost" data-add="1">+ 加一条</button></div>'
+        + '<div class="panel-body"><p class="slot-hint">想到哪个工具可以写、可以拍，先记下来。</p><div class="slot-list">';
+      insp.forEach(function (r, i) {
+        var acts = r.state === 'live'
+          ? '<button class="mini ok" data-mv="' + i + '">归工具库</button><button class="mini no" data-kl="' + i + '">淘汰</button>'
+          : '<button class="mini" data-kl="' + i + '">' + (r.state === 'moved' ? '已归库' : '已淘汰') + '</button>';
+        html += ui.slotRow(i, r, acts);
+      });
+      html += '</div></div></section>';
+
+      html += '<section class="panel"><div class="panel-head"><h3>工具库概览</h3></div>'
+        + '<div class="panel-body"><div class="kv">'
+        + '<div class="cell"><b>' + s.tools.lib.length + '</b><span>工具总数</span></div>'
+        + '<div class="cell"><b>' + mNew + '</b><span>本月新增</span></div>'
+        + '<div class="cell"><b>' + totalTimes + '</b><span>累计推广次数</span></div>'
+        + '<div class="cell"><b>' + new Set(s.tools.lib.map(function (r) { return (r.category || '').trim(); }).filter(Boolean)).size + '</b><span>类别数</span></div>'
+        + '</div><div class="toast-tip" style="margin-top:12px">公众号「今日成文」里把某篇的「工具推送」标成「是」，点推送就会自动进这个工具库。'
+        + '附件存在本机浏览器里，单个不超过 2MB；Word / Excel 浏览器不能直接看，点开是下载到本地打开。</div>'
+        + '</div></section></div>';
+
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>工具库 <span class="count" data-cnt="tool-lib">' + s.tools.lib.length + '</span></h3>'
+        + '<span class="sub">表头可拖拽调宽 · ▼ 筛选 · 附件列可传 Word / HTML / Excel，点文件名看原文件</span><span class="grow"></span>'
+        + '<div class="btnbar">'
+        + ui.btn('up-lib', '上传 Excel')
+        + ui.btn('ref-lib', '刷新')
+        + ui.btn('save-lib', '保存')
+        + ui.btn('down-lib', '下载 Excel')
+        + '</div></div><div id="toolTable"></div></section>';
+
+      view.innerHTML = html;
+      mount();
+    }
+
+    function mount() {
+      var s = S.state;
+      new DT(view.querySelector('#toolTable'), {
+        columns: TOOL_LIB, rows: s.tools.lib, emptyText: '工具库是空的',
+        onChange: function () { setCnt(view, 'tool-lib', s.tools.lib.length); S.emit(); }
+      });
+
+      bindSlots(view, s.tools.insp, S.TODAY(), {
+        onMove: function (i) {
+          var rec = ui.getSlots(s.tools.insp, S.TODAY(), 4)[i];
+          if (!rec.text.trim()) return g.toast('先写内容再归库');
+          s.tools.lib.push({ id: g.uid(), _d: S.TODAY(), sphTopic: '', gzhTopic: '', tool: rec.text, category: '', times: '1' });
+          rec.state = 'moved';
+          S.save(true); paint();
+          g.toast('已归入工具库');
+        },
+        onKill: function (i) {
+          var rec = ui.getSlots(s.tools.insp, S.TODAY(), 4)[i];
+          rec.state = rec.state === 'dead' ? 'live' : 'dead';
+          S.save(true); paint();
+        },
+        onAdd: function () {
+          s.tools.insp.push({ id: g.uid(), date: S.TODAY(), slot: ui.getSlots(s.tools.insp, S.TODAY(), 4).length, text: '', state: 'live' });
+          S.save(true); paint();
+        }
+      });
+
+      var on = function (act, fn) { var b = view.querySelector('[data-act="' + act + '"]'); if (b) b.addEventListener('click', fn); };
+      on('up-lib', function () {
+        X.pick(function (res) {
+          var r = X.mapRows(res, TOOL_LIB, function (m) { return appendRows(s.tools.lib, m, 'tool'); });
+          S.save(true); paint();
+          g.toast('导入 ' + r.added + ' 条' + (r.dup ? '，跳过重复 ' + r.dup + ' 条' : ''));
+        });
+      });
+      on('ref-lib', function () { S.load(); paint(); g.toast('已刷新'); });
+      on('save-lib', function () { S.save(true); g.toast('已保存到本机'); });
+      on('down-lib', function () { X.download(s.tools.lib, TOOL_LIB, '工具库_' + S.TODAY()); });
+    }
+  }
+
+  g.PAGES = g.PAGES || {};
+  g.PAGES.gzh = { label: '公众号选题', render: pageGzh };
+  g.PAGES.sph = { label: '视频号选题', render: pageSph };
+  g.PAGES.tools = { label: '工具类', render: pageTools };
+})(window);
+
+</script>
+<script>
+/* page-misc.js */
+/* ================= 锻炼 / 中医 / 每日清单 / 其他 ================= */
+(function (g) {
+  'use strict';
+  var S = g.Store, ui = g.ui, DT = g.DataTable;
+
+  function ensureToday(arr, date, slot) {
+    var r = arr.filter(function (x) { return x.date === date && x.slot === slot; })[0];
+    if (!r) { r = { id: g.uid(), date: date, slot: slot, name: '', duration: '' }; arr.push(r); }
+    return r;
+  }
+
+  /* ============================================================
+     锻炼 / 中医（同一个结构）
+     ============================================================ */
+  function healthPage(cfg) {
+    return function (view) {
+      paint();
+
+      function paint() {
+        var s = S.state, today = S.TODAY();
+        var store = s[cfg.mod];
+        var month = today.slice(0, 7);
+        var mLib = store.lib.filter(function (r) { return (r.date || '').slice(0, 7) === month; });
+        var mDays = new Set(mLib.map(function (r) { return r.date; })).size;
+        var mMin = mLib.reduce(function (a, r) { return a + (parseFloat(r.duration) || 0); }, 0);
+        var todayItems = store.today.filter(function (r) { return r.name; });
+        var todayMin = todayItems.reduce(function (a, r) { return a + (parseFloat(r.duration) || 0); }, 0);
+        var ws = S.weekStat()[cfg.mod];
+
+        var html = '<div class="duo">';
+
+        /* 今日录入 */
+        html += '<section class="panel"><div class="panel-head">'
+          + '<h3>今日' + cfg.verb + ' <span class="count" data-cnt="today">' + todayItems.length + '</span></h3>'
+          + '<span class="sub">' + today + ' · 今天共 ' + todayMin + ' 分钟</span>'
+          + '<span class="grow"></span><button class="btn sm ghost" data-add="1">+ 加一条</button></div>'
+          + '<div class="panel-body"><p class="slot-hint">' + cfg.hint + '过了今天，这些记录会自动进' + cfg.libName + '。</p>'
+          + '<div class="slot-list">';
+        var slots = [];
+        for (var i = 0; i < Math.max(4, store.today.length + 1); i++) {
+          var rec = store.today.filter(function (x) { return x.slot === i; })[0] || { text: '', name: '', duration: '', slot: i };
+          slots.push(rec);
+          html += '<div class="slot">'
+            + '<span class="no">' + (i + 1) + '</span>'
+            + '<span class="txt"><input data-hin-name="' + i + '" value="' + ui.esc(rec.name) + '" placeholder="' + cfg.itemLabel + '"></span>'
+            + '<span class="txt" style="max-width:96px;flex:0 0 96px"><input data-hin-dur="' + i + '" value="' + ui.esc(rec.duration) + '" placeholder="分钟" inputmode="numeric"></span>'
+            + '</div>';
+        }
+        html += '</div></div></section>';
+
+        /* 本月统计 + 本周 */
+        html += '<section class="panel"><div class="panel-head"><h3>本月概览</h3><span class="sub">' + month + '</span></div>'
+          + '<div class="panel-body"><div class="kv">'
+          + '<div class="cell"><b>' + mDays + '</b><span>本月' + cfg.verb + '天数</span></div>'
+          + '<div class="cell"><b>' + mLib.length + '</b><span>本月条目</span></div>'
+          + '<div class="cell"><b>' + mMin + '</b><span>本月总时长(分钟)</span></div>'
+          + '</div>'
+          + '<div style="display:flex;align-items:center;gap:14px;margin-top:14px">'
+          + ui.donut(ws, 7, cfg.color)
+          + '<div style="font-size:12.5px;color:var(--ink-2)">本周 7 天里' + cfg.verb + '了 <b>' + ws + '</b> 天'
+          + (ws < 7 ? '，还差 <b>' + (7 - ws) + '</b> 天' : '，满勤') + '。</div>'
+          + '</div></div></section></div>';
+
+        /* 库 */
+        html += '<section class="panel"><div class="panel-head">'
+          + '<h3>' + cfg.libName + ' <span class="count" data-cnt="lib">' + store.lib.length + '</span></h3>'
+          + '<span class="sub">表头可拖拽调宽 · ▼ 筛选 · 下载可存成 Excel</span><span class="grow"></span>'
+          + '<div class="btnbar">'
+          + ui.btn('ref', '刷新')
+          + ui.btn('save', '保存')
+          + ui.btn('down', '下载 Excel')
+          + '</div></div><div id="hTable"></div></section>';
+
+        view.innerHTML = html;
+        mount();
+      }
+
+      function mount() {
+        var s = S.state, store = s[cfg.mod], today = S.TODAY();
+
+        new DT(view.querySelector('#hTable'), {
+          columns: [
+            { key: 'no', label: '序号', type: 'index', width: 56 },
+            { key: 'date', label: '日期', width: 120 },
+            { key: 'name', label: cfg.itemLabel, width: 320 },
+            { key: 'duration', label: '时长(分钟)', width: 120 },
+            { key: 'act', label: '', type: 'act', width: 42 }
+          ],
+          rows: store.lib, emptyText: '还没有历史记录，今天录入的内容明天会自动进来',
+          onChange: function () { S.emit(); }
+        });
+
+        view.querySelectorAll('[data-hin-name]').forEach(function (inp) {
+          inp.addEventListener('change', function () {
+            var r = ensureToday(store.today, today, +inp.dataset.hinName);
+            r.name = inp.value; S.save();
+            var el = view.querySelector('[data-cnt="today"]');
+            if (el) el.textContent = store.today.filter(function (x) { return x.name; }).length;
+          });
+        });
+        view.querySelectorAll('[data-hin-dur]').forEach(function (inp) {
+          inp.addEventListener('change', function () {
+            var r = ensureToday(store.today, today, +inp.dataset.hinDur);
+            r.duration = inp.value.replace(/[^\d.]/g, ''); S.save();
+          });
+        });
+        var addBtn = view.querySelector('[data-add]');
+        if (addBtn) addBtn.addEventListener('click', function () {
+          store.today.push({ id: g.uid(), date: today, slot: store.today.length, name: '', duration: '' });
+          S.save(); paint();
+        });
+
+        var on = function (act, fn) { var b = view.querySelector('[data-act="' + act + '"]'); if (b) b.addEventListener('click', fn); };
+        on('ref', function () { S.load(); paint(); g.toast('已刷新'); });
+        on('save', function () { S.save(true); g.toast('已保存到本机'); });
+        on('down', function () {
+          g.Excel.download(store.lib, [
+            { key: 'no', label: '序号', type: 'index' },
+            { key: 'date', label: '日期' },
+            { key: 'name', label: cfg.itemLabel },
+            { key: 'duration', label: '时长(分钟)' }
+          ], cfg.libName + '_' + S.TODAY());
+        });
+      }
+    };
+  }
+
+  /* ============================================================
+     每日清单
+     ============================================================ */
+  function pageChecklist(view) {
+    paint();
+
+    function paint() {
+      var s = S.state, today = S.TODAY();
+      var items = s.checklist.today.filter(function (r) { return r.text; });
+      var doneN = items.filter(function (r) { return r.done; }).length;
+      var month = today.slice(0, 7);
+      var mLib = s.checklist.lib.filter(function (r) { return (r.date || '').slice(0, 7) === month; });
+      var mDone = mLib.filter(function (r) { return r.done; }).length;
+
+      var html = '<div class="duo">';
+
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>今日清单 <span class="count" data-cnt="cl">' + items.length + '</span></h3>'
+        + '<span class="sub">' + today + ' · 已完成 ' + doneN + ' / ' + items.length + '</span>'
+        + '<span class="grow"></span><button class="btn sm ghost" data-add="1">+ 加一条</button></div>'
+        + '<div class="panel-body"><p class="slot-hint">点左边方块标记完成。今天的清单过了 0 点会自动进「本月计划库」。</p>'
+        + '<div class="slot-list">';
+      for (var i = 0; i < Math.max(4, s.checklist.today.length + 1); i++) {
+        var rec = s.checklist.today.filter(function (x) { return x.slot === i; })[0]
+          || { id: null, date: today, slot: i, text: '', done: false };
+        var isDone = !!rec.done && !!rec.text;
+        html += '<div class="slot' + (isDone ? ' done' : '') + '">'
+          + '<button class="no" data-cl-toggle="' + i + '" style="' + (isDone ? 'background:var(--brand);color:#fff' : '') + '">' + (isDone ? '✓' : (i + 1)) + '</button>'
+          + '<span class="txt"><input data-cl-in="' + i + '" value="' + ui.esc(rec.text) + '" placeholder="第 ' + (i + 1) + ' 件事…"></span>'
+          + '</div>';
+      }
+      html += '</div></div></section>';
+
+      html += '<section class="panel"><div class="panel-head"><h3>本月进度</h3><span class="sub">' + month + '</span></div>'
+        + '<div class="panel-body">'
+        + '<div class="kv">'
+        + '<div class="cell"><b>' + mLib.length + '</b><span>本月归档条数</span></div>'
+        + '<div class="cell"><b>' + mDone + '</b><span>已完成</span></div>'
+        + '<div class="cell"><b>' + (mLib.length - mDone) + '</b><span>未完成</span></div>'
+        + '</div>'
+        + '<div style="margin-top:12px;height:8px;border-radius:6px;background:var(--line);overflow:hidden">'
+        + '<div style="height:100%;width:' + (mLib.length ? Math.round(mDone / mLib.length * 100) : 0) + '%;background:var(--brand)"></div></div>'
+        + '<div class="toast-tip" style="margin-top:14px">想改历史记录的状态，直接在下表「状态」列选即可。</div>'
+        + '</div></section></div>';
+
+      html += '<section class="panel"><div class="panel-head">'
+        + '<h3>计划库 <span class="count" data-cnt="cllib">' + s.checklist.lib.length + '</span></h3>'
+        + '<span class="sub">每天 0 点自动并入 · 用「日期」列筛本月</span><span class="grow"></span>'
+        + '<div class="btnbar">'
+        + ui.btn('ref', '刷新')
+        + ui.btn('save', '保存')
+        + ui.btn('down', '下载 Excel')
+        + '</div></div><div id="clTable"></div></section>';
+
+      view.innerHTML = html;
+      mount();
+    }
+
+    function mount() {
+      var s = S.state, today = S.TODAY();
+
+      s.checklist.lib.forEach(function (r) { r.status = r.done ? '已完成' : '未完成'; });
+
+      new DT(view.querySelector('#clTable'), {
+        columns: [
+          { key: 'no', label: '序号', type: 'index', width: 56 },
+          { key: 'date', label: '日期', width: 120 },
+          { key: 'text', label: '事项', width: 420 },
+          { key: 'status', label: '状态', type: 'select', options: ['已完成', '未完成'], width: 110 },
+          { key: 'act', label: '', type: 'act', width: 42 }
+        ],
+        rows: s.checklist.lib,
+        emptyText: '还没有归档的清单',
+        onChange: function () {
+          var changed = false;
+          s.checklist.lib.forEach(function (r) {
+            var d = r.status === '已完成';
+            if (!!r.done !== d) { r.done = d; changed = true; }
+          });
+          if (changed) { S.save(true); setCntLib(); }
+        }
+      });
+
+      function setCntLib() {
+        var el = view.querySelector('[data-cnt="cllib"]');
+        if (el) el.textContent = s.checklist.lib.length;
+      }
+
+      view.querySelectorAll('[data-cl-in]').forEach(function (inp) {
+        inp.addEventListener('change', function () {
+          var r = ensureToday(s.checklist.today, today, +inp.dataset.clIn);
+          r.text = inp.value;
+          if (!r.text.trim()) r.done = false;
+          S.save(); paint();
+        });
+      });
+      view.querySelectorAll('[data-cl-toggle]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var r = s.checklist.today.filter(function (x) { return x.slot === +b.dataset.clToggle; })[0];
+          if (!r || !r.text) return g.toast('先写点什么再勾');
+          r.done = !r.done;
+          S.save(true); paint();
+        });
+      });
+      var addBtn = view.querySelector('[data-add]');
+      if (addBtn) addBtn.addEventListener('click', function () {
+        s.checklist.today.push({ id: g.uid(), date: today, slot: s.checklist.today.length, text: '', done: false });
+        S.save(); paint();
+      });
+
+      var on = function (act, fn) { var b = view.querySelector('[data-act="' + act + '"]'); if (b) b.addEventListener('click', fn); };
+      on('ref', function () { S.load(); paint(); g.toast('已刷新'); });
+      on('save', function () { S.save(true); g.toast('已保存到本机'); });
+      on('down', function () {
+        g.Excel.download(s.checklist.lib, [
+          { key: 'no', label: '序号', type: 'index' },
+          { key: 'date', label: '日期' },
+          { key: 'text', label: '事项' },
+          { key: 'status', label: '状态' }
+        ], '本月计划库_' + S.TODAY());
+      });
+    }
+  }
+
+  /* ============================================================
+     其他 + 数据备份
+     ============================================================ */
+  function pageOther(view) {
+    paint();
+
+    function paint() {
+      var s = S.state;
+      var totalRows = s.gzh.pool.length + s.gzh.arts.length + s.sph.pool.length + s.sph.arts.length
+        + s.tools.lib.length + s.exercise.lib.length + s.tcm.lib.length + s.checklist.lib.length;
+      var attachCount = s.tools.lib.filter(function (r) { return r.file && r.file.name; }).length;
+
+      var html = '<div class="duo">';
+      html += '<section class="panel"><div class="panel-head"><h3>随手记</h3><span class="sub">还没归类的想法都堆这儿</span>'
+        + '<span class="grow"></span><button class="btn sm" data-act="note-add">+ 新建</button></div>'
+        + '<div class="panel-body">';
+
+      if (!s.other.notes.length) {
+        html += '<div class="todo-empty">暂时空着。这里留着放「其他」模块，后续要加就加。</div>';
+      } else {
+        html += '<div class="note-list">';
+        s.other.notes.forEach(function (n, i) {
+          html += '<div class="note"><textarea data-note="' + i + '" placeholder="写点什么…">' + ui.esc(n.text) + '</textarea>'
+            + '<button class="del" data-note-del="' + i + '">✕</button></div>';
+        });
+        html += '</div>';
+      }
+      html += '</div></section>';
+
+      html += '<section class="panel"><div class="panel-head"><h3>数据总览</h3></div>'
+        + '<div class="panel-body"><div class="kv">'
+        + '<div class="cell"><b>' + s.gzh.pool.length + '</b><span>公众号选题</span></div>'
+        + '<div class="cell"><b>' + s.gzh.arts.length + '</b><span>公众号成文</span></div>'
+        + '<div class="cell"><b>' + s.sph.pool.length + '</b><span>视频号选题</span></div>'
+        + '<div class="cell"><b>' + s.sph.arts.length + '</b><span>视频号成文</span></div>'
+        + '<div class="cell"><b>' + s.tools.lib.length + '</b><span>工具库</span></div>'
+        + '<div class="cell"><b>' + s.exercise.lib.length + '</b><span>锻炼记录</span></div>'
+        + '<div class="cell"><b>' + s.tcm.lib.length + '</b><span>中医学习</span></div>'
+        + '<div class="cell"><b>' + totalRows + '</b><span>记录总数</span></div>'
+        + '<div class="cell"><b>' + attachCount + '</b><span>工具库附件</span></div>'
+        + '<div class="cell"><b>' + S.usageKB() + 'KB</b><span>已占用（上限约 5MB）</span></div>'
+        + '</div></div></section></div>';
+
+      html += '<section class="panel"><div class="panel-head"><h3>备份与迁移</h3>'
+        + '<span class="sub">换电脑、换手机、清缓存前，先导出一份</span></div>'
+        + '<div class="panel-body">'
+        + '<div class="btnbar" style="margin-bottom:12px">'
+        + '<button class="btn primary" data-act="exp">导出完整备份（.json）</button>'
+        + '<button class="btn" data-act="imp">导入备份</button>'
+        + '<button class="btn" data-act="copylink">复制工作台链接</button>'
+        + '<button class="btn danger" data-act="reset">清空全部数据</button>'
+        + '</div>'
+        + '<div class="toast-tip">数据存在你这台设备的浏览器里（localStorage），断网也能用、刷新不丢。'
+        + '换设备时：先在旧设备「导出完整备份」，在新设备打开同一个链接后「导入备份」。'
+        + '工具库的附件也一起打包在 json 里，所以备份文件会比较大。</div>'
+        + '<div class="toast-tip" style="margin-top:10px">浏览器本地空间大约 5MB，附件本身占地方。'
+        + '上面的「已占用」快到 4MB 时，导出一份备份、把用不上的附件删掉，不然会存不进去。</div>'
+        + '</div></section>';
+
+      if (g.Sync) {
+        html += '<section class="panel"><div class="panel-head"><h3>云端同步</h3>'
+          + '<span class="sub">手机 / 电脑 / 任意浏览器看同一份数据</span></div>'
+          + '<div class="panel-body" id="syncPanel">' + g.Sync.panelHTML() + '</div></section>';
+      }
+
+      view.innerHTML = html;
+      mount();
+      if (g.Sync) g.Sync.bindPanel(view.querySelector('#syncPanel'));
+    }
+
+    function mount() {
+      var s = S.state;
+      view.querySelectorAll('[data-note]').forEach(function (ta) {
+        ta.addEventListener('change', function () {
+          s.other.notes[+ta.dataset.note].text = ta.value;
+          S.save(); g.toast('已保存');
+        });
+      });
+      view.querySelectorAll('[data-note-del]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          s.other.notes.splice(+b.dataset.noteDel, 1);
+          S.save(true); paint();
+        });
+      });
+
+      var on = function (act, fn) { var b = view.querySelector('[data-act="' + act + '"]'); if (b) b.addEventListener('click', fn); };
+      on('note-add', function () {
+        s.other.notes.push({ id: g.uid(), text: '' });
+        S.save(true); paint();
+        var tas = view.querySelectorAll('[data-note]');
+        if (tas.length) tas[tas.length - 1].focus();
+      });
+      on('exp', function () {
+        var data = JSON.stringify(S.exportAll(), null, 2);
+        var blob = new Blob([data], { type: 'application/json' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = '工作台备份_' + S.TODAY() + '.json';
+        a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 3000);
+        g.toast('备份已下载');
+      });
+      on('imp', function () {
+        var inp = document.createElement('input');
+        inp.type = 'file'; inp.accept = '.json';
+        inp.onchange = function () {
+          var f = inp.files[0];
+          if (!f) return;
+          var fr = new FileReader();
+          fr.onload = function () {
+            try {
+              var obj = JSON.parse(String(fr.result));
+              ui.confirm({
+                title: '导入备份',
+                message: '导入会用备份里的数据覆盖现在所有内容，确定吗？',
+                tip: '当前数据会被替换。没导过备份的话，建议先点一次「导出完整备份」。',
+                yesText: '覆盖导入',
+                onYes: function () {
+                  try {
+                    S.importAll(obj);
+                    paint();
+                    g.toast('导入完成');
+                  } catch (e) { g.toast('导入失败：' + e.message); }
+                }
+              });
+            } catch (e) { g.toast('导入失败：' + e.message); }
+          };
+          fr.readAsText(f);
+        };
+        inp.click();
+      });
+      on('copylink', function () {
+        var url = location.href;
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(url).then(function () { g.toast('链接已复制'); },
+            function () { g.toast(url); });
+        } else { g.toast(url); }
+      });
+      on('reset', function () {
+        ui.confirm({
+          title: '清空全部数据',
+          message: '真的要清空吗？所有选题、成文、清单、锻炼、中医记录和附件都会没掉。',
+          tip: '这一步不能撤销。建议先导出一份完整备份再操作。',
+          danger: true,
+          yesText: '下一步',
+          onYes: function () {
+            ui.confirm({
+              title: '最后确认',
+              message: '再问一次：确定清空全部数据？',
+              danger: true,
+              yesText: '确认清空',
+              onYes: function () {
+                S.reset(); paint(); g.toast('已清空');
+              }
+            });
+          }
+        });
+      });
+    }
+  }
+
+  g.PAGES = g.PAGES || {};
+  g.PAGES.exercise = {
+    label: '锻炼',
+    render: healthPage({
+      mod: 'exercise', verb: '锻炼', itemLabel: '项目', libName: '锻炼库', color: '#6a8f3a',
+      hint: '填项目名称和分钟数就行，比如「快走 40」。'
+    })
+  };
+  g.PAGES.tcm = {
+    label: '中医',
+    render: healthPage({
+      mod: 'tcm', verb: '学习', itemLabel: '学习内容', libName: '中医学习库', color: '#8a5f8f',
+      hint: '今天看了哪一节、背了哪条，记一行即可。'
+    })
+  };
+  g.PAGES.checklist = { label: '每日清单', render: pageChecklist };
+  g.PAGES.other = { label: '其他', render: pageOther };
+})(window);
+
+</script>
+<script>
+/* sync.js */
+/* ================= 云端同步（GitHub 私有 Gist） ================= */
+(function (g) {
+  'use strict';
+  var Store = g.Store, ui = g.ui, toast = g.toast;
+  var KEY = 'ztr_sync_v1';
+  var API = 'https://api.github.com';
+  var FILE = 'workbench.json';
+  var LIMIT = 950 * 1024; // Gist 单文件约 1MB 上限，留点余量
+
+  var CFG = {
+    enabled: false,
+    token: '',
+    pubToken: '',
+    gistId: '',
+    publicUrl: '',
+    auto: true,
+    lastSync: 0,
+    lastError: ''
+  };
+
+  var applying = false;
+  var pushTimer = null;
+  var pollTimer = null;
+  var busy = false;
+  var panelRoot = null;
+
+  function loadCfg() {
+    try {
+      var o = JSON.parse(localStorage.getItem(KEY) || '{}');
+      Object.keys(CFG).forEach(function (k) { if (o[k] !== undefined) CFG[k] = o[k]; });
+    } catch (e) { }
+  }
+  function saveCfg() {
+    try { localStorage.setItem(KEY, JSON.stringify(CFG)); } catch (e) { }
+  }
+  function headers(token) {
+    return {
+      'Accept': 'application/vnd.github+json',
+      'Authorization': 'Bearer ' + (token || CFG.token),
+      'X-GitHub-Api-Version': '2022-11-28',
+      'Content-Type': 'application/json'
+    };
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m];
+    });
+  }
+  function timeText(ts) {
+    if (!ts) return '从未';
+    var d = new Date(ts);
+    var p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return (d.getMonth() + 1) + '/' + d.getDate() + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  function errText(e) {
+    if (!e) return '';
+    if (e.message) return e.message;
+    if (e.status === 401) return '令牌无效或过期';
+    if (e.status === 404) return '同步码找不到，或令牌没有权限';
+    if (e.status === 403) return 'GitHub 权限/频率限制，稍后再试';
+    return String(e);
+  }
+
+  function checkFetch() {
+    if (typeof fetch !== 'function') throw new Error('当前环境不支持网络同步，请换浏览器');
+    if (!CFG.token) throw new Error('还没填令牌');
+  }
+  function request(url, opt) {
+    return fetch(url, opt).then(function (r) {
+      if (!r.ok) {
+        var e = new Error('请求失败 HTTP ' + r.status);
+        e.status = r.status;
+        throw e;
+      }
+      return r.json();
+    });
+  }
+  function envelope() {
+    return {
+      app: 'ztr-workbench',
+      v: 1,
+      updatedAt: Date.now(),
+      data: Store.exportAll()
+    };
+  }
+  function serialize() {
+    var s = JSON.stringify(envelope());
+    if (s.length > LIMIT) {
+      throw new Error('数据太大（' + Math.round(s.length / 1024) + 'KB），超过 Gist 单文件上限。先删掉大附件再同步。');
+    }
+    return s;
+  }
+
+  /* ---- 创建 / 读取 / 上传 / 下载 ---- */
+  function createGist() {
+    checkFetch();
+    return request(API + '/gists', {
+      method: 'POST',
+      headers: headers(),
+      body: JSON.stringify({
+        description: '个人工作台 · 数据同步（请勿删除）',
+        public: false,
+        files: (function () {
+          var o = {}; o[FILE] = { content: serialize() }; return o;
+        })()
+      })
+    }).then(function (j) {
+      if (!j || !j.id) throw new Error('创建同步空间失败');
+      CFG.gistId = j.id;
+      CFG.lastSync = Date.now();
+      CFG.lastError = '';
+      saveCfg();
+      return j.id;
+    });
+  }
+
+  function pull(opt) {
+    opt = opt || {};
+    checkFetch();
+    if (!CFG.gistId) throw new Error('还没有同步码');
+    busy = true;
+    return request(API + '/gists/' + CFG.gistId, { headers: headers() })
+      .then(function (j) {
+        var f = j.files && j.files[FILE];
+        if (!f) throw new Error('云端没有找到 ' + FILE + '，可能这个 Gist 不是工作台建的');
+        var raw = f.content;
+        if (f.truncated || typeof raw !== 'string') {
+          throw new Error('云端文件太大，网页读取不完整。请在电脑上把附件清一清。');
+        }
+        var env;
+        try { env = JSON.parse(raw); } catch (e) { throw new Error('云端数据格式不对'); }
+        if (!env || !env.data) throw new Error('云端数据为空');
+
+        var remoteTs = env.updatedAt || 0;
+        if (!opt.force && remoteTs <= (CFG.lastSync || 0)) {
+          CFG.lastError = '';
+          saveCfg();
+          if (!opt.silent) toast('已经是最新，不用下载');
+          renderPanel();
+          return false;
+        }
+        // 本地有比云端更新的改动时，先问一句
+        var localTs = CFG.lastLocalEdit || 0;
+        if (!opt.force && localTs > remoteTs && !opt.silent) {
+          return new Promise(function (resolve) {
+            ui.confirm({
+              title: '两边都改过',
+              message: '云端是 ' + timeText(remoteTs) + ' 的版本，本机改动是 ' + timeText(localTs) + '。要用云端覆盖本机吗？',
+              tip: '选「用云端」会丢掉本机较新的改动；想保留本机就点取消，再点「立即上传」。',
+              yesText: '用云端',
+              onYes: function () { apply(env, remoteTs); resolve(true); },
+              onNo: function () { resolve(false); }
+            });
+          });
+        }
+        apply(env, remoteTs);
+        if (!opt.silent) toast('已从云端载入最新数据');
+        return true;
+      })
+      .catch(function (e) {
+        CFG.lastError = errText(e);
+        saveCfg();
+        renderPanel();
+        if (!opt.silent) toast(errText(e));
+        return false;
+      })
+      .then(function (r) { busy = false; return r; });
+  }
+
+  function apply(env, ts) {
+    applying = true;
+    try {
+      Store.importAll(env.data);
+      CFG.lastSync = ts || Date.now();
+      CFG.lastLocalEdit = 0;
+      CFG.lastError = '';
+      saveCfg();
+      if (g.App && g.App.refresh) g.App.refresh();
+    } finally {
+      applying = false;
+    }
+  }
+
+  function push(opt) {
+    opt = opt || {};
+    checkFetch();
+    if (!CFG.gistId) throw new Error('还没有同步码');
+    busy = true;
+    var body;
+    try { body = serialize(); } catch (e) {
+      busy = false;
+      CFG.lastError = e.message; saveCfg(); renderPanel();
+      toast(e.message);
+      return Promise.resolve(false);
+    }
+    var ts = JSON.parse(body).updatedAt;
+    return request(API + '/gists/' + CFG.gistId, {
+      method: 'PATCH',
+      headers: headers(),
+      body: JSON.stringify({ files: (function () { var o = {}; o[FILE] = { content: body }; return o; })() })
+    }).then(function () {
+      CFG.lastSync = ts;
+      CFG.lastLocalEdit = 0;
+      CFG.lastError = '';
+      saveCfg();
+      renderPanel();
+      if (!opt.silent) toast('已上传到云端');
+      return true;
+    }).catch(function (e) {
+      CFG.lastError = errText(e);
+      saveCfg();
+      renderPanel();
+      if (!opt.silent) toast(errText(e));
+      return false;
+    }).then(function (r) { busy = false; return r; });
+  }
+
+  function schedulePush() {
+    if (!CFG.enabled || !CFG.auto || applying || busy) return;
+    CFG.lastLocalEdit = Date.now();
+    saveCfg();
+    clearTimeout(pushTimer);
+    pushTimer = setTimeout(function () { push({ silent: true }); }, 2500);
+  }
+
+  function startPoll() {
+    clearInterval(pollTimer);
+    if (!CFG.enabled) return;
+    pollTimer = setInterval(function () {
+      if (busy || document.hidden) return;
+      pull({ silent: true });
+    }, 45000);
+  }
+
+  /* ---- 发布到 GitHub Pages（拿到真正公网网址） ---- */
+  var SITE_FILES = [
+    'index.html', 'manifest.webmanifest', 'sw.js', 'css/app.css',
+    'js/store.js', 'js/ui.js', 'js/table.js', 'js/page-home.js',
+    'js/page-content.js', 'js/page-misc.js', 'js/sync.js', 'js/app.js',
+    'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-144.png', 'icons/icon-32.png',
+    'icons/apple-touch-icon.png'
+  ];
+
+  function rawRequest(url, opt) {
+    return fetch(url, opt);
+  }
+
+  function toBase64(buf) {
+    var bytes = new Uint8Array(buf), bin = '', CHUNK = 0x8000;
+    for (var i = 0; i < bytes.length; i += CHUNK) {
+      bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CHUNK));
+    }
+    return btoa(bin);
+  }
+
+  function textToBase64(s) {
+    if (window.TextEncoder) return toBase64(new TextEncoder().encode(s).buffer);
+    return btoa(unescape(encodeURIComponent(s)));
+  }
+
+  function assetList() {
+    // 离线单文件版：整个页面已经在当前文档里，只发一个 index.html
+    if (location.protocol === 'file:') return [{ path: 'index.html', b64: textToBase64('<!DOCTYPE html>\n' + document.documentElement.outerHTML) }];
+    return null;
+  }
+
+  async function publishSite() {
+    var token = CFG.pubToken || CFG.token;
+    if (!token) throw new Error('先填「发布令牌」（需要 repo 权限）');
+    busy = true;
+    try {
+      var meRes = await rawRequest(API + '/user', { headers: headers(token) });
+      if (!meRes.ok) {
+        var e1 = new Error('令牌验证失败 HTTP ' + meRes.status); e1.status = meRes.status; throw e1;
+      }
+      var me = await meRes.json();
+      var login = me.login;
+      var repoName = 'ztr-workbench';
+      var repoUrl = API + '/repos/' + login + '/' + repoName;
+
+      var repoRes = await rawRequest(repoUrl, { headers: headers(token) });
+      var repo;
+      if (repoRes.status === 404) {
+        toast('正在创建仓库…');
+        var cr = await rawRequest(API + '/user/repos', {
+          method: 'POST', headers: headers(token),
+          body: JSON.stringify({
+            name: repoName, private: false, auto_init: true,
+            description: '张税然的个人工作台（静态站点）'
+          })
+        });
+        if (!cr.ok) {
+          var e2 = new Error('创建仓库失败 HTTP ' + cr.status); e2.status = cr.status; throw e2;
+        }
+        repo = await cr.json();
+        await new Promise(function (r) { setTimeout(r, 1200); });
+      } else if (!repoRes.ok) {
+        var e3 = new Error('读取仓库失败 HTTP ' + repoRes.status); e3.status = repoRes.status; throw e3;
+      } else {
+        repo = await repoRes.json();
+      }
+      var branch = repo.default_branch || 'main';
+
+      var offlineFiles = assetList();
+      var list = offlineFiles || SITE_FILES;
+      for (var i = 0; i < list.length; i++) {
+        var path = offlineFiles ? list[i].path : list[i];
+        var content = offlineFiles ? list[i].b64 : null;
+        if (!content) {
+          var local = await rawRequest(path, { cache: 'no-store' });
+          if (!local.ok) throw new Error('读取本地文件失败：' + path);
+          content = toBase64(await local.arrayBuffer());
+        }
+
+        var oldSha = null;
+        var existing = await rawRequest(repoUrl + '/contents/' + path + '?ref=' + branch, { headers: headers(token) });
+        if (existing.ok) {
+          try { oldSha = (await existing.json()).sha; } catch (e) { }
+        }
+        var body = { message: 'update ' + path, content: content, branch: branch };
+        if (oldSha) body.sha = oldSha;
+        var put = await rawRequest(repoUrl + '/contents/' + path, {
+          method: 'PUT', headers: headers(token), body: JSON.stringify(body)
+        });
+        if (!put.ok) {
+          var er = new Error('上传 ' + path + ' 失败 HTTP ' + put.status); er.status = put.status; throw er;
+        }
+      }
+
+      var pagesRes = await rawRequest(repoUrl + '/pages', {
+        method: 'POST', headers: headers(token),
+        body: JSON.stringify({ source: { branch: branch, path: '/' } })
+      });
+      if (!pagesRes.ok && pagesRes.status !== 409) {
+        var ep = new Error('开启 Pages 失败 HTTP ' + pagesRes.status); ep.status = pagesRes.status; throw ep;
+      }
+
+      CFG.publicUrl = 'https://' + login + '.github.io/' + repoName + '/';
+      CFG.lastError = '';
+      saveCfg();
+      renderPanel();
+      toast('公网地址已生成，约 1 分钟后可以访问');
+      return CFG.publicUrl;
+    } finally {
+      busy = false;
+    }
+  }
+
+  /* ---- 面板 ---- */
+  function panelHTML() {
+    var on = CFG.enabled;
+    var h = '<div class="btnbar" style="margin-bottom:10px">'
+      + '<span class="pill' + (on ? '' : ' dead') + '">' + (on ? '同步已开启' : '同步未开启') + '</span>'
+      + '<span style="color:var(--ink-3);font-size:12px">上次同步：' + timeText(CFG.lastSync) + '</span>'
+      + '</div>';
+
+    if (CFG.lastError) {
+      h += '<div style="color:var(--danger);font-size:12px;margin-bottom:8px">最近错误：' + esc(CFG.lastError) + '</div>';
+    }
+
+    h += '<div style="display:grid;gap:8px;margin-bottom:10px">'
+      + '<label style="font-size:12px;color:var(--ink-2)">GitHub 个人访问令牌（只需 gist 权限，只存在本机）'
+      + '<input class="input" id="syncToken" type="password" autocomplete="off" value="' + esc(CFG.token) + '" placeholder="ghp_..."></label>'
+      + '<label style="font-size:12px;color:var(--ink-2)">同步码（已有就填，留空自动新建）'
+      + '<input class="input" id="syncGist" value="' + esc(CFG.gistId) + '" placeholder="留空 = 新建一份云端数据"></label>'
+      + '<label style="font-size:12px;color:var(--ink-2)">发布令牌（需要 repo 权限，用来生成公网网址；留空则用上面的令牌）'
+      + '<input class="input" id="pubToken" type="password" autocomplete="off" value="' + esc(CFG.pubToken) + '" placeholder="勾了 repo 的 ghp_..."></label>'
+      + '</div>';
+
+    h += '<div class="btnbar">'
+      + (on ? '<button class="btn" data-sync="disable">关闭同步</button>'
+        : '<button class="btn primary" data-sync="enable">' + (CFG.gistId ? '开启同步' : '新建云端数据并开启') + '</button>')
+      + '<button class="btn" data-sync="push">立即上传</button>'
+      + '<button class="btn" data-sync="pull">立即下载</button>'
+      + '<button class="btn" data-sync="copy">复制同步码</button>'
+      + '<button class="btn primary" data-sync="publish">生成公网网址</button>'
+      + '</div>';
+
+    if (CFG.publicUrl) {
+      h += '<div style="margin-top:12px;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--panel-2)">'
+        + '<div style="font-size:12px;color:var(--ink-3);margin-bottom:4px">公网网址（手机、电脑、任意浏览器都能开）</div>'
+        + '<div style="word-break:break-all;font-size:13px;color:var(--brand)">' + esc(CFG.publicUrl) + '</div>'
+        + '<button class="btn sm" style="margin-top:8px" data-sync="copypub">复制公网网址</button></div>';
+    }
+
+    h += '<div class="toast-tip" style="margin-top:12px">'
+      + '怎么开：GitHub → Settings → Developer settings → Personal access tokens → Generate new token (classic)，'
+      + '只勾 <b>gist</b>，复制那串 ghp_ 开头的令牌填上面，点开启。'
+      + '手机上和别的电脑用同一个令牌 + 同一个同步码，就能看到同一份数据。</div>'
+      + '<div class="toast-tip" style="margin-top:8px">'
+      + '改动后约 2.5 秒自动上传，每 45 秒自动检查一次云端。数据放在你自己的私有 Gist 里，'
+      + '令牌和同步码别发给别人。附件也一起同步，太大的附件（整体超 950KB）会同步失败。</div>'
+      + '<div class="toast-tip" style="margin-top:8px">'
+      + '换了带 repo 权限的发布令牌，点「生成公网网址」，它会自动建一个公开仓库、把工作台文件传上去、开启 GitHub Pages。'
+      + '约 1 分钟后拿到一个 <b>https://你的用户名.github.io/ztr-workbench/</b> 的网址，那个才是真正公网、可以在手机加图标的网址。</div>';
+
+    return h;
+  }
+
+  function renderPanel() {
+    if (!panelRoot || !panelRoot.isConnected) return;
+    panelRoot.innerHTML = panelHTML();
+    bindPanel(panelRoot);
+  }
+
+  function bindPanel(root) {
+    panelRoot = root;
+    if (!root) return;
+    root.querySelectorAll('[data-sync]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var act = b.dataset.sync;
+        var tokenEl = root.querySelector('#syncToken');
+        var gistEl = root.querySelector('#syncGist');
+        var pubEl = root.querySelector('#pubToken');
+        if (tokenEl && tokenEl.value.trim()) CFG.token = tokenEl.value.trim();
+        if (gistEl && gistEl.value.trim()) CFG.gistId = gistEl.value.trim();
+        if (pubEl && pubEl.value.trim()) CFG.pubToken = pubEl.value.trim();
+        saveCfg();
+
+        if (act === 'enable') {
+          if (!CFG.token) { toast('先填令牌'); return; }
+          var hadGist = !!CFG.gistId;
+          var p = hadGist
+            ? pull({ force: true }).then(function (ok) {
+              if (ok === false && CFG.lastError) return false;
+              CFG.enabled = true; saveCfg(); startPoll(); renderPanel();
+              toast('已开启同步'); return true;
+            })
+            : createGist().then(function (id) {
+              CFG.enabled = true; saveCfg(); startPoll(); renderPanel();
+              toast('云端数据已建好，同步码：' + id);
+              return true;
+            });
+          p.catch(function (e) { toast(errText(e)); });
+        } else if (act === 'disable') {
+          CFG.enabled = false;
+          clearTimeout(pushTimer); clearInterval(pollTimer);
+          saveCfg(); renderPanel(); toast('已关闭同步');
+        } else if (act === 'push') {
+          if (!CFG.enabled) { toast('先开启同步'); return; }
+          push();
+        } else if (act === 'pull') {
+          if (!CFG.enabled) { toast('先开启同步'); return; }
+          pull({ force: true });
+        } else if (act === 'copy') {
+          if (!CFG.gistId) { toast('还没有同步码'); return; }
+          var txt = CFG.gistId;
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(txt).then(function () { toast('同步码已复制'); }, function () { toast(txt); });
+          } else toast(txt);
+        } else if (act === 'copypub') {
+          if (!CFG.publicUrl) { toast('还没有公网网址'); return; }
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(CFG.publicUrl).then(function () { toast('公网网址已复制'); }, function () { toast(CFG.publicUrl); });
+          } else toast(CFG.publicUrl);
+        } else if (act === 'publish') {
+          publishSite().catch(function (e) {
+            CFG.lastError = errText(e);
+            saveCfg(); renderPanel();
+            toast(errText(e));
+          });
+        }
+      });
+    });
+  }
+
+  /* ---- 启动 ---- */
+  function init() {
+    loadCfg();
+    // 拦截保存，自动排队上传
+    var original = Store.save;
+    Store.save = function () {
+      var r = original.apply(Store, arguments);
+      if (!applying) schedulePush();
+      return r;
+    };
+    if (CFG.enabled && CFG.token && CFG.gistId) {
+      startPoll();
+      setTimeout(function () { pull({ silent: true }); }, 800);
+    }
+  }
+
+  g.Sync = {
+    init: init,
+    panelHTML: panelHTML,
+    bindPanel: bindPanel,
+    renderPanel: renderPanel,
+    pull: pull,
+    push: push,
+    publishSite: publishSite,
+    config: function () { return CFG; },
+    _reset: function () {
+      CFG = { enabled: false, token: '', pubToken: '', gistId: '', publicUrl: '', auto: true, lastSync: 0, lastError: '' };
+      saveCfg();
+    }
+  };
+})(window);
+
+</script>
+<script>
+/* app.js */
+/* ================= 启动 / 路由 / 全局交互 ================= */
+(function (g) {
+  'use strict';
+  var S = g.Store;
+  var ORDER = ['home', 'gzh', 'sph', 'tools', 'exercise', 'tcm', 'checklist', 'other'];
+  var THEMES = ['green', 'blue', 'ink', 'sand'];
+  var current = 'home';
+  var view, tabs;
+
+  function todayLabel() {
+    var d = new Date();
+    var wk = '日一二三四五六'[d.getDay()];
+    return d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日 · 周' + wk;
+  }
+
+  function buildTabs() {
+    tabs.innerHTML = ORDER.map(function (k) {
+      var p = g.PAGES[k];
+      if (!p) return '';
+      return '<button data-tab="' + k + '"' + (k === current ? ' class="on"' : '') + '>' + p.label + '</button>';
+    }).join('');
+    tabs.querySelectorAll('[data-tab]').forEach(function (b) {
+      b.addEventListener('click', function () { go(b.dataset.tab); });
+    });
+  }
+
+  function go(key) {
+    if (!g.PAGES[key]) key = 'home';
+    current = key;
+    if (location.hash !== '#/' + key) {
+      try { history.replaceState(null, '', '#/' + key); } catch (e) { location.hash = '#/' + key; }
+    }
+    tabs.querySelectorAll('[data-tab]').forEach(function (b) {
+      b.classList.toggle('on', b.dataset.tab === key);
+    });
+    view.innerHTML = '';
+    try {
+      g.PAGES[key].render(view);
+    } catch (err) {
+      console.error(err);
+      view.innerHTML = '<div class="panel"><div class="panel-body">页面渲染出错：' + (err && err.message ? err.message : err)
+        + '<br><br>数据没丢，点下方按钮回首页。<br><br><button class="btn primary" onclick="location.hash=\'#/home\';location.reload()">回首页</button></div></div>';
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  /* ---- 数据面板 ---- */
+  function openSheet(html) {
+    var mask = document.getElementById('sheetMask');
+    document.getElementById('sheetTitle').textContent = '数据与备份';
+    document.getElementById('sheetBody').innerHTML = html;
+    mask.hidden = false;
+    return mask;
+  }
+
+  function bindSheet() {
+    var mask = document.getElementById('sheetMask');
+    document.getElementById('sheetClose').addEventListener('click', function () { mask.hidden = true; });
+    mask.addEventListener('click', function (e) { if (e.target === mask) mask.hidden = true; });
+  }
+
+  function menuHTML() {
+    return '<p>数据保存在这台设备的浏览器里，随时可导出成文件带走。</p>'
+      + '<div class="btnbar" style="margin:10px 0 14px">'
+      + '<button class="btn primary" data-m="exp">导出完整备份</button>'
+      + '<button class="btn" data-m="imp">导入备份</button>'
+      + '<button class="btn" data-m="copy">复制本页链接</button>'
+      + '<button class="btn" data-m="more">更多（去"其他"页）</button>'
+      + '</div>'
+      + '<p style="color:var(--ink-3);font-size:12px">记录总数：'
+      + (S.state.gzh.pool.length + S.state.gzh.arts.length + S.state.sph.pool.length + S.state.sph.arts.length
+        + S.state.tools.lib.length + S.state.exercise.lib.length + S.state.tcm.lib.length + S.state.checklist.lib.length)
+      + ' 条 · 版本 v1.0</p>';
+  }
+
+  function bindMenu() {
+    var mask = document.getElementById('sheetMask');
+    var body = document.getElementById('sheetBody');
+    body.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-m]');
+      if (!b) return;
+      var act = b.dataset.m;
+      if (act === 'exp') {
+        var blob = new Blob([JSON.stringify(S.exportAll(), null, 2)], { type: 'application/json' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = '工作台备份_' + S.TODAY() + '.json';
+        a.click();
+        g.toast('备份已下载');
+      } else if (act === 'imp') {
+        var inp = document.createElement('input');
+        inp.type = 'file'; inp.accept = '.json';
+        inp.onchange = function () {
+          var f = inp.files[0]; if (!f) return;
+          var fr = new FileReader();
+          fr.onload = function () {
+            try {
+              S.importAll(JSON.parse(String(fr.result)));
+              mask.hidden = true; go(current); g.toast('导入完成');
+            } catch (err) { g.toast('导入失败：' + err.message); }
+          };
+          fr.readAsText(f);
+        };
+        inp.click();
+      } else if (act === 'copy') {
+        if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { g.toast('链接已复制'); }, function () { g.toast(location.href); });
+      } else if (act === 'more') {
+        mask.hidden = true; go('other');
+      }
+    });
+  }
+
+  /* ---- 启动 ---- */
+  function boot() {
+    view = document.getElementById('view');
+    tabs = document.getElementById('tabs');
+
+    S.load();
+    if (g.Sync) g.Sync.init();
+    document.documentElement.setAttribute('data-theme', S.state.theme || 'green');
+    document.getElementById('todayLabel').textContent = todayLabel();
+
+    buildTabs();
+    bindSheet();
+    bindMenu();
+
+    var h = (location.hash || '').replace('#/', '');
+    go(g.PAGES[h] ? h : 'home');
+
+    // 风格切换
+    document.getElementById('btnTheme').addEventListener('click', function () {
+      var i = THEMES.indexOf(S.state.theme || 'green');
+      var next = THEMES[(i + 1) % THEMES.length];
+      S.setTheme(next);
+      go(current);
+      var names = { green: '竹青（浅绿）', blue: '藏青（商务蓝）', ink: '墨灰', sand: '宣纸（暖米）' };
+      g.toast('已切换到 ' + names[next]);
+    });
+
+    document.getElementById('btnMenu').addEventListener('click', function () {
+      openSheet(menuHTML());
+    });
+
+    // 跨零点：自动归档
+    setInterval(function () {
+      var t = S.TODAY();
+      if (S.state.lastOpen !== t) {
+        S.state.lastOpen = t;
+        S.rollover();
+        document.getElementById('todayLabel').textContent = todayLabel();
+        g.toast('已跨天，昨日记录归档完成');
+        go(current);
+      }
+    }, 60000);
+
+    // 多标签页同步
+    window.addEventListener('storage', function (e) {
+      if (e.key && e.key.indexOf('ztr_workbench') === 0) {
+        S.load();
+        go(current);
+      }
+    });
+
+    // 离开前落盘
+    window.addEventListener('beforeunload', function () { S.save(true); });
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') S.rollover();
+    });
+
+    // Service Worker
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      navigator.serviceWorker.register('sw.js').catch(function () { });
+    }
+  }
+
+  g.App = { go: go, boot: boot, refresh: function () { go(current); } };
+  document.addEventListener('DOMContentLoaded', boot);
+})(window);
+
+</script>
+
+
+</body></html>
